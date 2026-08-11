@@ -1,0 +1,36 @@
+/* Simple responsive styles for the school site */
+:root{
+	--primary:#2b7a78;
+	--accent:#f4a261;
+	--muted:#666;
+	--bg:#f7f7f9;
+	--container:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Arial, sans-serif;margin:0;color:#222;background:var(--bg);}
+.container{max-width:var(--container);margin:0 auto;padding:1rem}
+.site-header{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.06);}
+.site-header .container{display:flex;align-items:center;gap:1rem}
+.logo{margin:0;color:var(--primary)}
+#nav{margin-left:auto;display:flex;gap:1rem}
+#nav a{text-decoration:none;color:var(--muted)}
+#nav a:hover{color:var(--primary)}
+#nav-toggle{display:none;background:none;border:0;font-size:1.25rem}
+.hero{background:linear-gradient(90deg, #eaf7f7, #fff);padding:3rem 0;text-align:center}
+.hero h2{margin:0 0.5rem 0.5rem;font-size:2rem}
+.btn{display:inline-block;padding:0.6rem 1rem;background:var(--primary);color:#fff;border-radius:6px;text-decoration:none}
+.section{padding:2rem 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+.teachers{display:flex;gap:1rem;flex-wrap:wrap}
+.teacher{background:#fff;padding:1rem;border-radius:8px;text-align:center;flex:1 1 160px}
+.teacher img{border-radius:50%}
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted)}
+form{display:grid;gap:0.5rem;max-width:600px}
+input,textarea{padding:0.6rem;border:1px solid #ddd;border-radius:6px}
+.status{margin-top:0.5rem;color:green}
+
+@media(max-width:700px){
+	#nav{display:none;flex-direction:column;background:#fff;position:absolute;right:1rem;top:64px;padding:0.5rem;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+	#nav-toggle{display:block;margin-left:auto}
+}

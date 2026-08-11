@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greenfield School</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Greenfield School</h1>
+            <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <nav id="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#classes">Classes</a>
+                <a href="#teachers">Teachers</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Welcome to Greenfield School</h2>
+                <p>Inspiring learners. Building futures.</p>
+                <a class="btn" href="#about">Learn More</a>
+            </div>
+        </section>
+
+        <section id="about" class="container section">
+            <h3>About Us</h3>
+            <p>
+                Greenfield School is a friendly community school focused on holistic
+                learning. We provide a safe, inclusive environment where students can
+                explore, create, and achieve.
+            </p>
+        </section>
+
+        <section id="classes" class="container section">
+            <h3>Our Classes</h3>
+            <div class="grid">
+                <article class="card">
+                    <h4>Math & Science</h4>
+                    <p>Hands-on experiments and problem solving.</p>
+                </article>
+                <article class="card">
+                    <h4>Arts & Music</h4>
+                    <p>Creative expression through visual and performing arts.</p>
+                </article>
+                <article class="card">
+                    <h4>Sports & Wellness</h4>
+                    <p>Team sports, health education, and outdoor activities.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="teachers" class="container section">
+            <h3>Meet Our Teachers</h3>
+            <div class="teachers">
+                <div class="teacher">
+                    <img src="https://via.placeholder.com/120" alt="Teacher" />
+                    <h4>Mrs. Allen</h4>
+                    <p>Grade 3 Teacher</p>
+                </div>
+                <div class="teacher">
+                    <img src="https://via.placeholder.com/120" alt="Teacher" />
+                    <h4>Mr. Gomez</h4>
+                    <p>Science Coordinator</p>
+                </div>
+                <div class="teacher">
+                    <img src="https://via.placeholder.com/120" alt="Teacher" />
+                    <h4>Ms. Patel</h4>
+                    <p>Art & Music</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container section">
+            <h3>Contact Us</h3>
+            <form id="contactForm">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required />
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p id="formStatus" class="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Greenfield School — All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
