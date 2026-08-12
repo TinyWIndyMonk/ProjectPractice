@@ -1,1065 +1,478 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Janakalyan Primary School | Inspiring Young Minds Since 1995</title>
-    <meta
-      name="description"
-      content="Janakalyan Primary School — A premier institution dedicated to nurturing young minds with quality education, experienced faculty, and holistic development programs from Pre-Primary to Grade 8."
-    />
-    <meta
-      name="keywords"
-      content="Janakalyan Primary School, primary school, education, admissions, Maharashtra school"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <!-- EmailJS Library -->
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"
-    ></script>
-  </head>
-  <body>
-    <!-- Page Loader -->
-    <div id="loader" class="loader">
-      <div class="loader-inner">
-        <div class="loader-logo">JPS</div>
-        <p class="loader-tagline">Inspiring Young Minds</p>
-        <div class="loader-bar"><div class="loader-progress"></div></div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Janakalyan Primary School — quality education, holistic development and a caring learning environment.">
+  <title>Janakalyan Primary School | Quality Education, Bright Futures</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-mark">JPS</div>
+      <div class="loader-name">Janakalyan Primary School</div>
+      <div class="loader-line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Top utility bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span>📍 Janakalyan Nagar</span>
+        <span>📞 +91 98765 43210</span>
+        <span>✉️ info@janakalyanschool.edu</span>
+      </div>
+      <div class="utility-right">
+        <a href="#contact">Admissions</a>
+        <a href="#contact">Notice Board</a>
+        <a href="#contact">Contact</a>
       </div>
     </div>
+  </div>
 
-    <!-- ===== NAVIGATION ===== -->
-    <header class="site-header" id="site-header">
-      <div class="container nav-container">
-        <a
-          href="#home"
-          class="logo-wrap"
-          aria-label="Janakalyan Primary School Home"
-        >
-          <div class="logo-icon">🏫</div>
-          <div class="logo-text">
-            <span class="logo-main">Janakalyan</span>
-            <span class="logo-sub">Primary School</span>
-          </div>
-        </a>
-        <nav id="nav" role="navigation" aria-label="Main Navigation">
-          <a href="#home" class="nav-link active">Home</a>
-          <a href="#about" class="nav-link">About</a>
-          <a href="#courses" class="nav-link">Courses</a>
-          <a href="#faculty" class="nav-link">Faculty</a>
-          <a href="#life" class="nav-link">School Life</a>
-          <a href="#contact" class="nav-link">Contact</a>
-        </nav>
-        <a href="#contact" class="btn btn-nav" id="enroll-btn">Enroll Now</a>
-        <button
-          id="nav-toggle"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-          aria-controls="nav"
-        >
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </header>
-
-    <main>
-      <!-- ===== HERO SECTION ===== -->
-      <section id="home" class="hero">
-        <div class="hero-bg">
-          <div class="hero-shape shape-1"></div>
-          <div class="hero-shape shape-2"></div>
-          <div class="hero-shape shape-3"></div>
-          <div class="hero-dots"></div>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Janakalyan Primary School Home">
+        <div class="brand-emblem">J</div>
+        <div class="brand-copy">
+          <strong>Janakalyan</strong>
+          <span>Primary School</span>
         </div>
-        <div class="container hero-container">
-          https://github.com/TinyWIndyMonk/ProjectPractice.git
-          <div class="hero-text" data-aos="left">
-            <span class="hero-badge"
-              >🎓 Est. 1995 &nbsp;·&nbsp; Excellence in Education</span
-            >
-            <h1>
-              Nurturing Young Minds,<br /><em class="highlight"
-                >Building Bright Futures</em
-              >
-            </h1>
-            <p>
-              At Janakalyan Primary School, we believe every child is a seed of
-              extraordinary potential. Our dedicated educators cultivate
-              curiosity, creativity, and character in a safe, joyful, and
-              inclusive environment.
-            </p>
-            <div class="hero-btns">
-              <a href="#about" class="btn btn-primary">Discover Our School</a>
-              <a href="#contact" class="btn btn-outline">Enroll Your Child</a>
-            </div>
-            <div class="hero-stats">
-              <div class="hero-stat">
-                <span class="stat-num" data-target="28">0</span
-                ><span class="stat-plus">+</span>
-                <span class="stat-label">Years of Excellence</span>
-              </div>
-              <div class="stat-divider"></div>
-              <div class="hero-stat">
-                <span class="stat-num" data-target="850">0</span
-                ><span class="stat-plus">+</span>
-                <span class="stat-label">Happy Students</span>
-              </div>
-              <div class="stat-divider"></div>
-              <div class="hero-stat">
-                <span class="stat-num" data-target="45">0</span
-                ><span class="stat-plus">+</span>
-                <span class="stat-label">Expert Teachers</span>
-              </div>
-            </div>
-          </div>
-          <div class="hero-visual" data-aos="right">
-            <div class="hero-img-wrap">
-              <img
-                src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700&q=85&fit=crop"
-                alt="Students studying at Janakalyan Primary School"
-              />
-              <div class="hero-card card-rating">
-                <span class="card-emoji">⭐</span>
-                <div>
-                  <strong>4.9 / 5.0</strong>
-                  <small>Parent Rating</small>
-                </div>
-              </div>
-              <div class="hero-card card-admit">
-                <span class="card-emoji">✅</span>
-                <div>
-                  <strong>Admissions Open</strong>
-                  <small>2026 – 27 Session</small>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <a href="#about" class="hero-scroll" aria-label="Scroll down">
-          <span class="scroll-dot"></span>
-        </a>
-      </section>
+      </a>
 
-      <!-- ===== ANNOUNCEMENT BAR ===== -->
-      <div
-        class="announcement-bar"
-        role="marquee"
-        aria-label="School announcements"
-      >
-        <div class="container announce-inner">
-          <span class="announce-tag">📢 Notices</span>
-          <div class="announce-track-wrap">
-            <p class="announce-track">
-              🎉 Admissions Open for 2026–27 Academic Year &nbsp;|&nbsp; 🏆
-              Annual Sports Day: August 28, 2026 &nbsp;|&nbsp; 📅 Parent–Teacher
-              Meeting: September 5, 2026 &nbsp;|&nbsp; 🖥️ New Smart Computer Lab
-              Inaugurated &nbsp;|&nbsp; 📚 Summer Reading Program: Enroll Today!
-            </p>
-          </div>
-        </div>
-      </div>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#courses" class="nav-link">Academics</a>
+        <a href="#faculty" class="nav-link">Faculty</a>
+        <a href="#life" class="nav-link">School Life</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
 
-      <!-- ===== ABOUT SECTION ===== -->
-      <section id="about" class="section about-section">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-badge">Who We Are</span>
-            <h2>About Janakalyan Primary School</h2>
-            <p>
-              A place where every child's journey begins with love, learning,
-              and limitless possibility.
-            </p>
-          </div>
+      <a class="header-cta" href="#contact">Enquire Now <span>→</span></a>
 
-          <div class="about-grid">
-            <div class="about-image reveal">
-              <img
-                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700&q=85&fit=crop"
-                alt="Janakalyan School campus"
-              />
-              <div class="about-img-badge">
-                <div class="aib-icon">🏆</div>
-                <div>
-                  <strong>Best Primary School</strong>
-                  <small>Maharashtra Awards 2024</small>
-                </div>
-              </div>
-            </div>
-            <div class="about-content reveal">
-              <h3>Our Story &amp; Vision</h3>
-              <p>
-                Founded in 1995, Janakalyan Primary School was built on a vision
-                to provide quality education accessible to every child in our
-                community. Over nearly three decades, we have grown into a
-                thriving institution with thousands of proud alumni making their
-                mark across various fields.
-              </p>
-              <p>
-                We follow the national curriculum while integrating modern
-                pedagogical approaches that make learning engaging, meaningful,
-                and joyful. Our small class sizes ensure each child receives
-                personalised attention and care.
-              </p>
-              <div class="about-features">
-                <div class="feature-item">
-                  <div class="feature-icon">📚</div>
-                  <div>
-                    <strong>Modern Curriculum</strong>
-                    <p>NCERT-aligned with activity-based learning</p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon">🖥️</div>
-                  <div>
-                    <strong>Smart Classrooms</strong>
-                    <p>Tech-equipped rooms for interactive lessons</p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon">🌱</div>
-                  <div>
-                    <strong>Holistic Development</strong>
-                    <p>Academic + co-curricular + sports programs</p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon">🛡️</div>
-                  <div>
-                    <strong>Safe &amp; Secure</strong>
-                    <p>24/7 CCTV, trained staff, secure campus</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-          <!-- School Info Cards -->
-          <div class="info-cards reveal">
-            <div class="info-card" id="info-location">
-              <div class="info-icon">📍</div>
-              <h4>Location</h4>
-              <p>
-                123 School Road, Janakalyan Nagar,<br />Maharashtra – 400001
-              </p>
-            </div>
-            <div class="info-card" id="info-hours">
-              <div class="info-icon">🕒</div>
-              <h4>School Hours</h4>
-              <p>Monday – Saturday<br />8:00 AM – 2:30 PM</p>
-            </div>
-            <div class="info-card" id="info-phone">
-              <div class="info-icon">📞</div>
-              <h4>Phone</h4>
-              <p>+91 98765 43210<br />+91 98765 43211</p>
-            </div>
-            <div class="info-card" id="info-email">
-              <div class="info-icon">✉️</div>
-              <h4>Email</h4>
-              <p>
-                info@janakalyanschool.edu<br />principal@janakalyanschool.edu
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-pattern"></div>
 
-      <!-- ===== STATS BANNER ===== -->
-      <section class="stats-section" aria-label="School statistics">
-        <div class="container stats-grid">
-          <div class="stat-item reveal">
-            <span class="stat-icon">🎓</span>
-            <span class="stat-number" data-target="850">0</span>
-            <span class="stat-label">Enrolled Students</span>
-          </div>
-          <div class="stat-item reveal">
-            <span class="stat-icon">👨‍🏫</span>
-            <span class="stat-number" data-target="45">0</span>
-            <span class="stat-label">Expert Teachers</span>
-          </div>
-          <div class="stat-item reveal">
-            <span class="stat-icon">🏆</span>
-            <span class="stat-number" data-target="120">0</span>
-            <span class="stat-label">Awards Won</span>
-          </div>
-          <div class="stat-item reveal">
-            <span class="stat-icon">📅</span>
-            <span class="stat-number" data-target="28">0</span>
-            <span class="stat-label">Years of Excellence</span>
-          </div>
-          <div class="stat-item reveal">
-            <span class="stat-icon">👨‍👩‍👧‍👦</span>
-            <span class="stat-number" data-target="5000">0</span>
-            <span class="stat-label">Alumni Network</span>
-          </div>
-          <div class="stat-item reveal">
-            <span class="stat-icon">⭐</span>
-            <span class="stat-number" data-target="99">0</span>
-            <span class="stat-label">% Pass Rate</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== COURSES SECTION ===== -->
-      <section id="courses" class="section courses-section">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-badge">What We Offer</span>
-            <h2>Our Classes &amp; Programs</h2>
-            <p>
-              Comprehensive education from Pre-Primary to Grade 8, thoughtfully
-              designed for every stage of your child's development.
-            </p>
-          </div>
-          <div class="courses-grid">
-            <article class="course-card reveal" id="course-preprimary">
-              <div class="course-icon">🌸</div>
-              <div class="course-badge">Ages 3–5</div>
-              <h4>Pre-Primary (Nursery – KG)</h4>
-              <p>
-                Play-based learning that nurtures curiosity, social skills, and
-                school readiness in a warm, caring environment.
-              </p>
-              <ul class="course-features">
-                <li>✓ Phonics &amp; Early Literacy</li>
-                <li>✓ Number Sense &amp; Math Play</li>
-                <li>✓ Art, Craft &amp; Music</li>
-                <li>✓ Physical &amp; Motor Development</li>
-              </ul>
-              <a href="#contact" class="btn btn-course">Enquire Now</a>
-            </article>
-
-            <article class="course-card featured reveal" id="course-primary">
-              <div class="course-ribbon">Most Popular</div>
-              <div class="course-icon">📖</div>
-              <div class="course-badge">Grades I – IV</div>
-              <h4>Primary Classes (I – IV)</h4>
-              <p>
-                Building foundational skills in literacy, numeracy, science, and
-                social studies with activity-based approaches.
-              </p>
-              <ul class="course-features">
-                <li>✓ English &amp; Hindi Language</li>
-                <li>✓ Mathematics</li>
-                <li>✓ Environmental Science</li>
-                <li>✓ General Knowledge &amp; GK</li>
-              </ul>
-              <a href="#contact" class="btn btn-course-light">Enquire Now</a>
-            </article>
-
-            <article class="course-card reveal" id="course-upperprimary">
-              <div class="course-icon">🔬</div>
-              <div class="course-badge">Grades V – VIII</div>
-              <h4>Upper Primary (V – VIII)</h4>
-              <p>
-                Deepening conceptual understanding and critical thinking across
-                all core subjects with a focus on excellence.
-              </p>
-              <ul class="course-features">
-                <li>✓ Science &amp; Mathematics</li>
-                <li>✓ Social Studies &amp; History</li>
-                <li>✓ Computer Education</li>
-                <li>✓ Marathi &amp; Second Language</li>
-              </ul>
-              <a href="#contact" class="btn btn-course">Enquire Now</a>
-            </article>
-
-            <article class="course-card reveal" id="course-arts">
-              <div class="course-icon">🎨</div>
-              <div class="course-badge">All Grades</div>
-              <h4>Arts &amp; Co-Curricular</h4>
-              <p>
-                Enriching school life with arts, music, and cultural programs
-                that build well-rounded, confident individuals.
-              </p>
-              <ul class="course-features">
-                <li>✓ Visual Arts &amp; Crafts</li>
-                <li>✓ Music &amp; Classical Dance</li>
-                <li>✓ Drama &amp; Public Speaking</li>
-                <li>✓ Robotics &amp; STEM Club</li>
-              </ul>
-              <a href="#contact" class="btn btn-course">Enquire Now</a>
-            </article>
-
-            <article class="course-card reveal" id="course-digital">
-              <div class="course-icon">💻</div>
-              <div class="course-badge">Grades III – VIII</div>
-              <h4>Digital Literacy</h4>
-              <p>
-                Preparing students for the future with essential computer
-                skills, coding basics, and responsible digital citizenship.
-              </p>
-              <ul class="course-features">
-                <li>✓ Computer Fundamentals</li>
-                <li>✓ Scratch Programming</li>
-                <li>✓ MS Office Suite</li>
-                <li>✓ Internet Safety</li>
-              </ul>
-              <a href="#contact" class="btn btn-course">Enquire Now</a>
-            </article>
-
-            <article class="course-card reveal" id="course-sports">
-              <div class="course-icon">🏃</div>
-              <div class="course-badge">All Grades</div>
-              <h4>Sports &amp; Physical Education</h4>
-              <p>
-                Professional coaching in cricket, football, kabaddi, and
-                athletics on our well-maintained sports grounds.
-              </p>
-              <ul class="course-features">
-                <li>✓ Cricket &amp; Football</li>
-                <li>✓ Kabaddi &amp; Kho-Kho</li>
-                <li>✓ Athletics &amp; Track</li>
-                <li>✓ Yoga &amp; Wellness</li>
-              </ul>
-              <a href="#contact" class="btn btn-course">Enquire Now</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== FACULTY SECTION ===== -->
-      <section id="faculty" class="section faculty-section">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-badge">Our Educators</span>
-            <h2>Meet Our Dedicated Faculty</h2>
-            <p>
-              Our team of 45+ experienced, passionate educators are committed to
-              bringing out the very best in every child.
-            </p>
-          </div>
-          <div class="faculty-grid">
-            <article class="faculty-card reveal" id="faculty-principal">
-              <div class="faculty-img">
-                <img
-                  src="https://randomuser.me/api/portraits/women/44.jpg"
-                  alt="Dr. Sunita Sharma – Principal"
-                />
-                <div class="faculty-overlay">
-                  <a
-                    href="mailto:principal@janakalyanschool.edu"
-                    class="faculty-mail-btn"
-                    >✉️ Send Email</a
-                  >
-                </div>
-              </div>
-              <div class="faculty-info">
-                <span class="faculty-role">Principal</span>
-                <h4>Dr. Sunita Sharma</h4>
-                <p>M.Ed, Ph.D in Education &nbsp;|&nbsp; 22 Years Exp.</p>
-                <div class="faculty-tags">
-                  <span>Leadership</span>
-                  <span>Curriculum Design</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="faculty-card reveal" id="faculty-vp">
-              <div class="faculty-img">
-                <img
-                  src="https://randomuser.me/api/portraits/men/32.jpg"
-                  alt="Mr. Rajesh Patil – Vice Principal"
-                />
-                <div class="faculty-overlay">
-                  <a
-                    href="mailto:r.patil@janakalyanschool.edu"
-                    class="faculty-mail-btn"
-                    >✉️ Send Email</a
-                  >
-                </div>
-              </div>
-              <div class="faculty-info">
-                <span class="faculty-role">Vice Principal &amp; Math Head</span>
-                <h4>Mr. Rajesh Patil</h4>
-                <p>M.Sc Mathematics &nbsp;|&nbsp; 18 Years Exp.</p>
-                <div class="faculty-tags">
-                  <span>Mathematics</span>
-                  <span>Science</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="faculty-card reveal" id="faculty-english">
-              <div class="faculty-img">
-                <img
-                  src="https://randomuser.me/api/portraits/women/68.jpg"
-                  alt="Ms. Priya Desai – English Head"
-                />
-                <div class="faculty-overlay">
-                  <a
-                    href="mailto:p.desai@janakalyanschool.edu"
-                    class="faculty-mail-btn"
-                    >✉️ Send Email</a
-                  >
-                </div>
-              </div>
-              <div class="faculty-info">
-                <span class="faculty-role">English Department Head</span>
-                <h4>Ms. Priya Desai</h4>
-                <p>M.A English Literature &nbsp;|&nbsp; 14 Years Exp.</p>
-                <div class="faculty-tags">
-                  <span>English</span>
-                  <span>Literature</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="faculty-card reveal" id="faculty-science">
-              <div class="faculty-img">
-                <img
-                  src="https://randomuser.me/api/portraits/men/56.jpg"
-                  alt="Mr. Anil Kumar – Science Teacher"
-                />
-                <div class="faculty-overlay">
-                  <a
-                    href="mailto:a.kumar@janakalyanschool.edu"
-                    class="faculty-mail-btn"
-                    >✉️ Send Email</a
-                  >
-                </div>
-              </div>
-              <div class="faculty-info">
-                <span class="faculty-role">Senior Science Teacher</span>
-                <h4>Mr. Anil Kumar</h4>
-                <p>M.Sc Physics &nbsp;|&nbsp; 10 Years Exp.</p>
-                <div class="faculty-tags">
-                  <span>Physics</span>
-                  <span>Chemistry</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="faculty-card reveal" id="faculty-preprimary">
-              <div class="faculty-img">
-                <img
-                  src="https://randomuser.me/api/portraits/women/25.jpg"
-                  alt="Ms. Meena Joshi – Pre-Primary Coordinator"
-                />
-                <div class="faculty-overlay">
-                  <a
-                    href="mailto:m.joshi@janakalyanschool.edu"
-                    class="faculty-mail-btn"
-                    >✉️ Send Email</a
-                  >
-                </div>
-              </div>
-              <div class="faculty-info">
-                <span class="faculty-role">Pre-Primary Coordinator</span>
-                <h4>Ms. Meena Joshi</h4>
-                <p>B.Ed, Montessori Certified &nbsp;|&nbsp; 12 Years Exp.</p>
-                <div class="faculty-tags">
-                  <span>Nursery</span>
-                  <span>Kindergarten</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="faculty-card reveal" id="faculty-sports">
-              <div class="faculty-img">
-                <img
-                  src="https://randomuser.me/api/portraits/men/14.jpg"
-                  alt="Mr. Suresh Naik – Sports Teacher"
-                />
-                <div class="faculty-overlay">
-                  <a
-                    href="mailto:s.naik@janakalyanschool.edu"
-                    class="faculty-mail-btn"
-                    >✉️ Send Email</a
-                  >
-                </div>
-              </div>
-              <div class="faculty-info">
-                <span class="faculty-role">Sports &amp; PE Teacher</span>
-                <h4>Mr. Suresh Naik</h4>
-                <p>B.P.Ed, NIS Certified &nbsp;|&nbsp; 8 Years Exp.</p>
-                <div class="faculty-tags">
-                  <span>Cricket</span>
-                  <span>Athletics</span>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== SCHOOL LIFE SECTION ===== -->
-      <section id="life" class="section life-section">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-badge">Campus Life</span>
-            <h2>Life at Janakalyan</h2>
-            <p>
-              From morning assembly to sports afternoons, every day at
-              Janakalyan is a new adventure in learning and friendship.
-            </p>
-          </div>
-          <div class="life-grid">
-            <div class="life-card life-large reveal" id="life-classroom">
-              <img
-                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&q=80&fit=crop"
-                alt="Students in a smart classroom"
-              />
-              <div class="life-label">Smart Classrooms</div>
-            </div>
-            <div class="life-card reveal" id="life-library">
-              <img
-                src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=500&q=80&fit=crop"
-                alt="School library"
-              />
-              <div class="life-label">Library</div>
-            </div>
-            <div class="life-card reveal" id="life-sports">
-              <img
-                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80&fit=crop"
-                alt="Students playing sports"
-              />
-              <div class="life-label">Sports Ground</div>
-            </div>
-            <div class="life-card reveal" id="life-science">
-              <img
-                src="https://images.unsplash.com/photo-1567177662154-dfeb4c93b6ae?w=500&q=80&fit=crop"
-                alt="Science lab experiments"
-              />
-              <div class="life-label">Science Lab</div>
-            </div>
-            <div class="life-card reveal" id="life-arts">
-              <img
-                src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500&q=80&fit=crop"
-                alt="Art class"
-              />
-              <div class="life-label">Art &amp; Craft</div>
-            </div>
-          </div>
-
-          <!-- Testimonials -->
-          <div class="section-header reveal" style="margin-top: 5rem">
-            <span class="section-badge">Parent Reviews</span>
-            <h2>What Parents Say About Us</h2>
-          </div>
-          <div class="testimonials-grid">
-            <blockquote class="testimonial-card reveal" id="testimonial-1">
-              <div class="stars">⭐⭐⭐⭐⭐</div>
-              <p>
-                "Janakalyan has been an absolute blessing for our daughter. The
-                teachers are incredibly caring and the curriculum is
-                well-structured. Our child looks forward to school every single
-                day!"
-              </p>
-              <footer class="testimonial-author">
-                <img
-                  src="https://randomuser.me/api/portraits/women/12.jpg"
-                  alt="Mrs. Kavita Mehta"
-                />
-                <div>
-                  <strong>Mrs. Kavita Mehta</strong>
-                  <small>Parent of Grade 4 Student</small>
-                </div>
-              </footer>
-            </blockquote>
-            <blockquote class="testimonial-card reveal" id="testimonial-2">
-              <div class="stars">⭐⭐⭐⭐⭐</div>
-              <p>
-                "The co-curricular activities here are outstanding. My son has
-                developed a deep love for cricket and painting alongside his
-                academics. A truly holistic school experience!"
-              </p>
-              <footer class="testimonial-author">
-                <img
-                  src="https://randomuser.me/api/portraits/men/23.jpg"
-                  alt="Mr. Dinesh Kulkarni"
-                />
-                <div>
-                  <strong>Mr. Dinesh Kulkarni</strong>
-                  <small>Parent of Grade 6 Student</small>
-                </div>
-              </footer>
-            </blockquote>
-            <blockquote class="testimonial-card reveal" id="testimonial-3">
-              <div class="stars">⭐⭐⭐⭐⭐</div>
-              <p>
-                "The principal and staff go above and beyond. Communication is
-                always excellent and I feel informed about my child's progress
-                at every step. Highly recommend to all parents!"
-              </p>
-              <footer class="testimonial-author">
-                <img
-                  src="https://randomuser.me/api/portraits/women/33.jpg"
-                  alt="Ms. Rekha Soni"
-                />
-                <div>
-                  <strong>Ms. Rekha Soni</strong>
-                  <small>Parent of Grade 2 Student</small>
-                </div>
-              </footer>
-            </blockquote>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== CONTACT SECTION ===== -->
-      <section id="contact" class="section contact-section">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-badge">Get In Touch</span>
-            <h2>Contact Us or Apply for Admission</h2>
-            <p>
-              Have questions? We'd love to hear from you. Fill out the form and
-              our team will respond within 24 hours.
-            </p>
-          </div>
-          <div class="contact-grid">
-            <!-- Info Side -->
-            <div class="contact-info reveal">
-              <h3>School Information</h3>
-              <div class="contact-item" id="ci-address">
-                <div class="ci-icon">📍</div>
-                <div>
-                  <strong>Address</strong>
-                  <p>
-                    123 School Road, Janakalyan Nagar,<br />Maharashtra –
-                    400001, India
-                  </p>
-                </div>
-              </div>
-              <div class="contact-item" id="ci-phone">
-                <div class="ci-icon">📞</div>
-                <div>
-                  <strong>Phone Numbers</strong>
-                  <p>
-                    +91 98765 43210 (Office)<br />+91 98765 43211 (Admissions)
-                  </p>
-                </div>
-              </div>
-              <div class="contact-item" id="ci-email">
-                <div class="ci-icon">✉️</div>
-                <div>
-                  <strong>Email Addresses</strong>
-                  <p>
-                    info@janakalyanschool.edu<br />admissions@janakalyanschool.edu
-                  </p>
-                </div>
-              </div>
-              <div class="contact-item" id="ci-hours">
-                <div class="ci-icon">🕒</div>
-                <div>
-                  <strong>Office Hours</strong>
-                  <p>Mon – Sat: 8:00 AM – 4:00 PM<br />Sunday: Closed</p>
-                </div>
-              </div>
-              <div class="contact-map">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.1160985511!2d72.74110195568228!3d19.082758110803877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1692000000000!5m2!1sen!2sin"
-                  width="100%"
-                  height="220"
-                  style="border: 0; border-radius: 12px"
-                  allowfullscreen=""
-                  loading="lazy"
-                  title="Janakalyan Primary School Location Map"
-                  referrerpolicy="no-referrer-when-downgrade"
-                >
-                </iframe>
-              </div>
-            </div>
-
-            <!-- Form Side -->
-            <div class="contact-form-wrap reveal">
-              <form
-                id="contactForm"
-                class="contact-form"
-                novalidate
-                aria-label="Contact form"
-              >
-                <h3>Send Us a Message</h3>
-                <div class="form-row">
-                  <div class="form-group">
-                    <label for="name"
-                      >Full Name <span class="req">*</span></label
-                    >
-                    <input
-                      id="name"
-                      name="name"
-                      type="text"
-                      placeholder="Your full name"
-                      required
-                      autocomplete="name"
-                    />
-                  </div>
-                  <div class="form-group">
-                    <label for="phone">Phone Number</label>
-                    <input
-                      id="phone"
-                      name="phone"
-                      type="tel"
-                      placeholder="+91 XXXXX XXXXX"
-                      autocomplete="tel"
-                    />
-                  </div>
-                </div>
-                <div class="form-group">
-                  <label for="email"
-                    >Email Address <span class="req">*</span></label
-                  >
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    placeholder="your@email.com"
-                    required
-                    autocomplete="email"
-                  />
-                </div>
-                <div class="form-group">
-                  <label for="subject">Topic <span class="req">*</span></label>
-                  <select id="subject" name="subject" required>
-                    <option value="">Select a topic…</option>
-                    <option value="Admission Enquiry">Admission Enquiry</option>
-                    <option value="Academic Information">
-                      Academic Information
-                    </option>
-                    <option value="Fee Structure">Fee Structure</option>
-                    <option value="Facilities">
-                      Facilities &amp; Infrastructure
-                    </option>
-                    <option value="Faculty">Faculty Information</option>
-                    <option value="Other">Other</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="message"
-                    >Your Message <span class="req">*</span></label
-                  >
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Write your message here…"
-                    required
-                  ></textarea>
-                </div>
-                <button type="submit" class="btn btn-submit" id="submitBtn">
-                  <span class="btn-text">📨 Send Message</span>
-                  <span
-                    class="btn-spinner"
-                    aria-hidden="true"
-                    style="display: none"
-                    >⏳ Sending…</span
-                  >
-                </button>
-                <p
-                  id="formStatus"
-                  class="form-status"
-                  aria-live="polite"
-                  role="alert"
-                ></p>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- ===== FOOTER ===== -->
-    <footer class="site-footer" role="contentinfo">
-      <div class="footer-top">
-        <div class="container footer-grid">
-          <div class="footer-brand">
-            <div class="logo-wrap" style="margin-bottom: 1rem">
-              <div class="logo-icon">🏫</div>
-              <div class="logo-text">
-                <span class="logo-main" style="color: white">Janakalyan</span>
-                <span class="logo-sub" style="color: rgba(255, 255, 255, 0.5)"
-                  >Primary School</span
-                >
-              </div>
-            </div>
-            <p>
-              Inspiring young minds since 1995. Building a generation of
-              thinkers, creators, and leaders through quality education and
-              holistic development.
-            </p>
-            <div class="footer-socials">
-              <a href="#" aria-label="Facebook" class="social-btn">f</a>
-              <a href="#" aria-label="Instagram" class="social-btn">📷</a>
-              <a href="#" aria-label="YouTube" class="social-btn">▶</a>
-              <a href="#" aria-label="WhatsApp" class="social-btn">💬</a>
-            </div>
-          </div>
-          <div class="footer-col">
-            <h5>Quick Links</h5>
-            <nav aria-label="Footer navigation">
-              <a href="#home">Home</a>
-              <a href="#about">About Us</a>
-              <a href="#courses">Our Classes</a>
-              <a href="#faculty">Faculty</a>
-              <a href="#life">School Life</a>
-              <a href="#contact">Contact &amp; Admissions</a>
-            </nav>
-          </div>
-          <div class="footer-col">
-            <h5>Academic Programs</h5>
-            <nav aria-label="Programs navigation">
-              <a href="#courses">Pre-Primary (Nursery–KG)</a>
-              <a href="#courses">Primary Classes (I–IV)</a>
-              <a href="#courses">Upper Primary (V–VIII)</a>
-              <a href="#courses">Arts &amp; Co-Curricular</a>
-              <a href="#courses">Digital Literacy</a>
-              <a href="#courses">Sports Programs</a>
-            </nav>
-          </div>
-          <div class="footer-col">
-            <h5>Contact Info</h5>
-            <address>
-              <p>
-                📍 123 School Road, Janakalyan Nagar,<br />Maharashtra – 400001
-              </p>
-              <p>📞 <a href="tel:+919876543210">+91 98765 43210</a></p>
-              <p>
-                ✉️
-                <a href="mailto:info@janakalyanschool.edu"
-                  >info@janakalyanschool.edu</a
-                >
-              </p>
-              <p>🕒 Mon–Sat: 8:00 AM – 4:00 PM</p>
-            </address>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <div class="container footer-bottom-inner">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <div class="eyebrow light">Welcome to Janakalyan Primary School</div>
+          <h1>Where every child learns, grows &amp; <em>shines.</em></h1>
           <p>
-            &copy; 2026 Janakalyan Primary School &mdash; All Rights Reserved.
+            A nurturing learning community focused on strong foundations,
+            character, creativity and the confidence to build a bright future.
           </p>
-          <p>Designed with ❤️ for Quality Education</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#about">Explore Our School <span>→</span></a>
+            <a class="btn btn-ghost" href="#contact">Admission Enquiry</a>
+          </div>
+
+          <div class="hero-trust">
+            <div><strong>28+</strong><span>Years of excellence</span></div>
+            <i></i>
+            <div><strong>850+</strong><span>Students</span></div>
+            <i></i>
+            <div><strong>45+</strong><span>Teachers</span></div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap reveal">
+          <div class="hero-image-card">
+            <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1200&q=85&auto=format&fit=crop"
+                 alt="Students learning together">
+            <div class="image-caption">
+              <span class="caption-icon">✦</span>
+              <div><strong>Learning with purpose</strong><small>Safe · Inclusive · Inspiring</small></div>
+            </div>
+          </div>
+          <div class="hero-float">
+            <span>★</span>
+            <div><strong>Admissions Open</strong><small>2026–27 Session</small></div>
+          </div>
         </div>
       </div>
-    </footer>
 
-    <!-- Back to Top Button -->
-    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">
-      ↑
+      <a href="#notices" class="hero-scroll" aria-label="Scroll to notices"><span></span></a>
+    </section>
+
+    <!-- Notice strip -->
+    <section id="notices" class="notice-strip">
+      <div class="container notice-inner">
+        <div class="notice-title"><span>📢</span> Latest Notice</div>
+        <div class="notice-marquee">
+          <p>Admissions are open for the 2026–27 academic session &nbsp; • &nbsp; Parent–Teacher Meeting &nbsp; • &nbsp; Annual Sports Day &nbsp; • &nbsp; New academic activities and clubs</p>
+        </div>
+        <a href="#contact">View all <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-intro split-intro reveal">
+          <div>
+            <span class="eyebrow">About Our School</span>
+            <h2>Education that builds <em>character</em>, not just careers.</h2>
+          </div>
+          <p>
+            Janakalyan Primary School is committed to creating a joyful,
+            disciplined and inclusive environment where children develop
+            academically, socially and creatively.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1000&q=85&auto=format&fit=crop"
+                 alt="Students in a classroom">
+            <div class="photo-tag"><strong>Our philosophy</strong><span>Learn · Lead · Serve</span></div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="small-heading">Who We Are</span>
+            <h3>A school where every learner is known, valued and encouraged.</h3>
+            <p>
+              We combine a strong academic foundation with activity-based
+              learning, sports, arts, technology and meaningful co-curricular
+              experiences.
+            </p>
+            <p>
+              Our goal is simple: help every child discover their strengths,
+              develop good values and become a confident lifelong learner.
+            </p>
+
+            <div class="feature-list">
+              <div><span>01</span><strong>Child-centred learning</strong><p>Lessons designed around curiosity and participation.</p></div>
+              <div><span>02</span><strong>Holistic development</strong><p>Academics, sports, arts, communication and values.</p></div>
+              <div><span>03</span><strong>Modern learning spaces</strong><p>Technology-supported classrooms and practical learning.</p></div>
+              <div><span>04</span><strong>Safe environment</strong><p>A caring campus with student wellbeing at the centre.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick stats -->
+    <section class="stats-band">
+      <div class="container stats-grid">
+        <div class="stat-item reveal"><strong data-target="850">0</strong><span>Students</span></div>
+        <div class="stat-item reveal"><strong data-target="45">0</strong><span>Teachers &amp; Staff</span></div>
+        <div class="stat-item reveal"><strong data-target="28">0</strong><span>Years of Excellence</span></div>
+        <div class="stat-item reveal"><strong data-target="5000">0</strong><span>Alumni</span></div>
+        <div class="stat-item reveal"><strong data-target="99">0</strong><span>Pass Rate %</span></div>
+      </div>
+    </section>
+
+    <!-- Academics / facilities -->
+    <section id="courses" class="section academics-section">
+      <div class="container">
+        <div class="section-intro center reveal">
+          <span class="eyebrow">Academics &amp; Facilities</span>
+          <h2>Everything a child needs to <em>thrive.</em></h2>
+          <p>Strong academics, practical learning and opportunities beyond the classroom.</p>
+        </div>
+
+        <div class="academic-grid">
+          <article class="academic-card reveal">
+            <div class="academic-number">01</div>
+            <div class="academic-icon">📚</div>
+            <h3>Primary Education</h3>
+            <p>Strong foundations in language, mathematics, science and social learning.</p>
+            <a href="#contact">Learn more →</a>
+          </article>
+
+          <article class="academic-card featured reveal">
+            <div class="academic-number">02</div>
+            <div class="academic-icon">🔬</div>
+            <h3>Science &amp; Discovery</h3>
+            <p>Hands-on activities that turn concepts into memorable learning experiences.</p>
+            <a href="#contact">Explore →</a>
+          </article>
+
+          <article class="academic-card reveal">
+            <div class="academic-number">03</div>
+            <div class="academic-icon">💻</div>
+            <h3>Digital Learning</h3>
+            <p>Computer education, coding basics and responsible digital citizenship.</p>
+            <a href="#contact">Learn more →</a>
+          </article>
+
+          <article class="academic-card reveal">
+            <div class="academic-number">04</div>
+            <div class="academic-icon">🎨</div>
+            <h3>Arts &amp; Culture</h3>
+            <p>Music, visual arts, drama and cultural activities that build confidence.</p>
+            <a href="#contact">Explore →</a>
+          </article>
+
+          <article class="academic-card reveal">
+            <div class="academic-number">05</div>
+            <div class="academic-icon">🏃</div>
+            <h3>Sports &amp; Wellness</h3>
+            <p>Regular sports, physical education and wellness activities for every child.</p>
+            <a href="#contact">Explore →</a>
+          </article>
+
+          <article class="academic-card reveal">
+            <div class="academic-number">06</div>
+            <div class="academic-icon">📖</div>
+            <h3>Library &amp; Reading</h3>
+            <p>A reading culture that encourages curiosity, imagination and independent learning.</p>
+            <a href="#contact">Visit →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events/news -->
+    <section class="section events-section">
+      <div class="container">
+        <div class="events-heading reveal">
+          <div>
+            <span class="eyebrow">News &amp; Events</span>
+            <h2>Stay connected with <em>school life.</em></h2>
+          </div>
+          <a class="text-link" href="#contact">View all updates →</a>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-feature reveal">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&q=85&auto=format&fit=crop" alt="Students at a school event">
+            <div class="event-overlay">
+              <span class="event-label">Featured Event</span>
+              <h3>Learning beyond the classroom</h3>
+              <p>Educational activities, celebrations, sports and student-led experiences throughout the year.</p>
+            </div>
+          </article>
+
+          <div class="event-list">
+            <article class="event-row reveal">
+              <div class="date-box"><strong>28</strong><span>AUG</span></div>
+              <div><span class="event-type">School Event</span><h3>Annual Sports Day</h3><p>A day of teamwork, energy and healthy competition.</p></div>
+              <span class="arrow">→</span>
+            </article>
+            <article class="event-row reveal">
+              <div class="date-box"><strong>05</strong><span>SEP</span></div>
+              <div><span class="event-type">Parents</span><h3>Parent–Teacher Meeting</h3><p>Working together to support every child's progress.</p></div>
+              <span class="arrow">→</span>
+            </article>
+            <article class="event-row reveal">
+              <div class="date-box"><strong>15</strong><span>SEP</span></div>
+              <div><span class="event-type">Academic</span><h3>Reading &amp; Learning Week</h3><p>Books, projects, presentations and classroom activities.</p></div>
+              <span class="arrow">→</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faculty -->
+    <section id="faculty" class="section faculty-section">
+      <div class="container">
+        <div class="section-intro center reveal">
+          <span class="eyebrow">Our Educators</span>
+          <h2>Meet the people behind <em>every success.</em></h2>
+          <p>Experienced educators who teach with patience, purpose and care.</p>
+        </div>
+
+        <div class="faculty-grid">
+          <article class="faculty-card reveal" id="faculty-principal">
+            <div class="faculty-photo"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Principal"></div>
+            <div class="faculty-info"><span>Principal</span><h3>Dr. Sunita Sharma</h3><p>Academic leadership &amp; school development</p></div>
+          </article>
+          <article class="faculty-card reveal" id="faculty-vp">
+            <div class="faculty-photo"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Vice Principal"></div>
+            <div class="faculty-info"><span>Vice Principal</span><h3>Mr. Rajesh Patil</h3><p>Mathematics &amp; student support</p></div>
+          </article>
+          <article class="faculty-card reveal" id="faculty-english">
+            <div class="faculty-photo"><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="English teacher"></div>
+            <div class="faculty-info"><span>English Department</span><h3>Ms. Priya Desai</h3><p>Language &amp; communication</p></div>
+          </article>
+          <article class="faculty-card reveal" id="faculty-science">
+            <div class="faculty-photo"><img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Science teacher"></div>
+            <div class="faculty-info"><span>Science Department</span><h3>Mr. Anil Kumar</h3><p>Science &amp; practical learning</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- School life / gallery -->
+    <section id="life" class="section life-section">
+      <div class="container">
+        <div class="events-heading reveal">
+          <div>
+            <span class="eyebrow">School Life</span>
+            <h2>More than classrooms. <em>A community.</em></h2>
+          </div>
+          <p class="section-side-note">Explore moments from learning, creativity, friendship and celebration.</p>
+        </div>
+
+        <div class="life-grid">
+          <article class="life-card large reveal" id="life-classroom">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&q=85&auto=format&fit=crop" alt="Classroom learning">
+            <div class="life-label"><strong>Classroom Learning</strong><span>Curiosity in action</span></div>
+          </article>
+          <article class="life-card reveal" id="life-library">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900&q=85&auto=format&fit=crop" alt="School library">
+            <div class="life-label"><strong>Library</strong><span>Read. Imagine. Discover.</span></div>
+          </article>
+          <article class="life-card reveal" id="life-sports">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=900&q=85&auto=format&fit=crop" alt="Students in sports">
+            <div class="life-label"><strong>Sports</strong><span>Teamwork &amp; confidence</span></div>
+          </article>
+          <article class="life-card reveal" id="life-science">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900&q=85&auto=format&fit=crop" alt="Science learning">
+            <div class="life-label"><strong>Science</strong><span>Discover through doing</span></div>
+          </article>
+          <article class="life-card reveal" id="life-arts">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900&q=85&auto=format&fit=crop" alt="Arts activity">
+            <div class="life-label"><strong>Arts &amp; Culture</strong><span>Express your creativity</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principal message -->
+    <section class="message-section">
+      <div class="container message-grid">
+        <div class="message-photo reveal">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="School principal">
+          <div class="message-badge">Principal's Message</div>
+        </div>
+        <div class="message-copy reveal">
+          <span class="eyebrow">A Word From Our Principal</span>
+          <div class="quote-mark">“</div>
+          <h2>We value every child in our care.</h2>
+          <p>
+            Our responsibility is not only to teach lessons, but to create an
+            environment in which children feel safe to ask questions, make
+            mistakes, discover their abilities and grow into responsible citizens.
+          </p>
+          <p>
+            Together with parents and our wider community, we strive to make
+            every school day meaningful.
+          </p>
+          <strong>Dr. Sunita Sharma</strong>
+          <span class="role">Principal, Janakalyan Primary School</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-header reveal">
+          <span class="eyebrow light">Get In Touch</span>
+          <h2>Let's begin your child's <em>journey.</em></h2>
+          <p>Have a question about admissions, programs or school life? We would be happy to help.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details reveal">
+            <div class="contact-detail"><span>📍</span><div><small>Visit Us</small><p>123 School Road, Janakalyan Nagar<br>Maharashtra – 400001</p></div></div>
+            <div class="contact-detail"><span>📞</span><div><small>Call Us</small><p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="tel:+919876543211">+91 98765 43211</a></p></div></div>
+            <div class="contact-detail"><span>✉️</span><div><small>Email</small><p><a href="mailto:info@janakalyanschool.edu">info@janakalyanschool.edu</a></p></div></div>
+            <div class="contact-detail"><span>🕒</span><div><small>Office Hours</small><p>Monday – Saturday<br>8:00 AM – 4:00 PM</p></div></div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form id="contactForm" class="contact-form">
+              <div class="form-row">
+                <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+                <label>Phone<input type="tel" name="phone" placeholder="+91 XXXXX XXXXX"></label>
+              </div>
+              <div class="form-row">
+                <label>Email Address<input type="email" name="email" placeholder="you@example.com" required></label>
+                <label>Topic
+                  <select name="subject" required>
+                    <option value="">Select a topic</option>
+                    <option>Admission Enquiry</option>
+                    <option>Academic Programs</option>
+                    <option>Fees &amp; Scholarships</option>
+                    <option>School Facilities</option>
+                    <option>General Enquiry</option>
+                  </select>
+                </label>
+              </div>
+              <label>Message<textarea name="message" rows="5" placeholder="How can we help you?" required></textarea></label>
+              <button type="submit" id="submitBtn" class="btn btn-gold btn-submit">
+                <span class="btn-text">Send Enquiry <span>→</span></span>
+                <span class="btn-spinner" style="display:none">⏳ Sending…</span>
+              </button>
+              <p id="formStatus" class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand footer-brand-logo">
+          <div class="brand-emblem">J</div>
+          <div class="brand-copy"><strong>Janakalyan</strong><span>Primary School</span></div>
+        </div>
+        <p>Building confident learners through quality education, strong values and a joyful school experience.</p>
+        <div class="footer-socials"><a href="#">f</a><a href="#">◎</a><a href="#">▶</a><a href="#">W</a></div>
+      </div>
+      <div class="footer-col"><h4>Explore</h4><a href="#about">About Us</a><a href="#courses">Academics</a><a href="#faculty">Faculty</a><a href="#life">School Life</a><a href="#contact">Admissions</a></div>
+      <div class="footer-col"><h4>Programs</h4><a href="#courses">Primary Education</a><a href="#courses">Science &amp; Discovery</a><a href="#courses">Digital Learning</a><a href="#courses">Arts &amp; Culture</a><a href="#courses">Sports &amp; Wellness</a></div>
+      <div class="footer-col"><h4>Contact</h4><p>123 School Road<br>Janakalyan Nagar<br>Maharashtra – 400001</p><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:info@janakalyanschool.edu">info@janakalyanschool.edu</a></div>
+    </div>
+    <div class="footer-bottom"><div class="container"><span>© 2026 Janakalyan Primary School. All Rights Reserved.</span><span>Quality Education • Strong Values • Bright Futures</span></div></div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">↑</button>
+
+  <!-- AI Assistant -->
+  <div id="chatWidget" class="chat-widget" role="complementary" aria-label="School AI Assistant">
+    <button id="chatToggle" class="chat-toggle" aria-label="Open school assistant" aria-expanded="false" aria-controls="chatWindow">
+      <span class="chat-toggle-icon open-icon">💬</span>
+      <span class="chat-toggle-icon close-icon" style="display:none">✕</span>
+      <span class="chat-badge" id="chatBadge">1</span>
     </button>
 
-    <!-- ===== AI CHATBOT WIDGET ===== -->
-    <div
-      id="chatWidget"
-      class="chat-widget"
-      role="complementary"
-      aria-label="School AI Assistant"
-    >
-      <!-- Floating Toggle Button -->
-      <button
-        id="chatToggle"
-        class="chat-toggle"
-        aria-label="Open school assistant chatbot"
-        aria-expanded="false"
-        aria-controls="chatWindow"
-      >
-        <span class="chat-toggle-icon open-icon">💬</span>
-        <span class="chat-toggle-icon close-icon" style="display: none">✕</span>
-        <span class="chat-badge" id="chatBadge">1</span>
-      </button>
-
-      <!-- Chat Window -->
-      <div
-        id="chatWindow"
-        class="chat-window"
-        role="dialog"
-        aria-modal="false"
-        aria-label="JPS School Assistant"
-        hidden
-      >
-        <!-- Header -->
-        <div class="chat-header">
-          <div class="chat-header-info">
-            <div class="chat-avatar">🏫</div>
-            <div>
-              <strong>JPS Assistant</strong>
-              <span class="chat-status"
-                ><span class="status-dot"></span>Online</span
-              >
-            </div>
-          </div>
-          <button id="chatClose" class="chat-close-btn" aria-label="Close chat">
-            ✕
-          </button>
-        </div>
-
-        <!-- Messages -->
-        <div
-          id="chatMessages"
-          class="chat-messages"
-          aria-live="polite"
-          aria-label="Chat messages"
-        >
-          <!-- Welcome message injected by JS -->
-        </div>
-
-        <!-- Quick Replies -->
-        <div
-          id="quickReplies"
-          class="quick-replies"
-          aria-label="Quick reply options"
-        >
-          <button
-            class="quick-reply"
-            data-msg="What are the admission requirements?"
-          >
-            📋 Admissions
-          </button>
-          <button class="quick-reply" data-msg="What are the school timings?">
-            🕒 Timings
-          </button>
-          <button class="quick-reply" data-msg="What courses do you offer?">
-            📚 Courses
-          </button>
-          <button
-            class="quick-reply"
-            data-msg="Tell me about the fee structure"
-          >
-            💰 Fees
-          </button>
-          <button class="quick-reply" data-msg="How can I contact the school?">
-            📞 Contact
-          </button>
-          <button class="quick-reply" data-msg="Tell me about the faculty">
-            👩‍🏫 Faculty
-          </button>
-        </div>
-
-        <!-- Input Area -->
-        <div class="chat-input-area">
-          <input
-            type="text"
-            id="chatInput"
-            class="chat-input"
-            placeholder="Ask about admissions, courses…"
-            aria-label="Type your message"
-            autocomplete="off"
-            maxlength="200"
-          />
-          <button id="chatSend" class="chat-send-btn" aria-label="Send message">
-            ➤
-          </button>
-        </div>
-        <p class="chat-footer-note">
-          Powered by JPS AI · School information bot
-        </p>
+    <div id="chatWindow" class="chat-window" role="dialog" aria-label="School Assistant" hidden>
+      <div class="chat-header">
+        <div class="chat-header-info"><div class="chat-avatar">🏫</div><div><strong>JPS Assistant</strong><span class="chat-status"><span class="status-dot"></span>Online</span></div></div>
+        <button id="chatClose" class="chat-close-btn" aria-label="Close chat">✕</button>
       </div>
+      <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+      <div id="quickReplies" class="quick-replies">
+        <button class="quick-reply" data-msg="What are the admission requirements?">📋 Admissions</button>
+        <button class="quick-reply" data-msg="What are the school timings?">🕒 Timings</button>
+        <button class="quick-reply" data-msg="What courses do you offer?">📚 Courses</button>
+        <button class="quick-reply" data-msg="Tell me about the fee structure">💰 Fees</button>
+        <button class="quick-reply" data-msg="How can I contact the school?">📞 Contact</button>
+      </div>
+      <div class="chat-input-area"><input id="chatInput" class="chat-input" type="text" placeholder="Ask about admissions, courses…" autocomplete="off" maxlength="200"><button id="chatSend" class="chat-send-btn" aria-label="Send message">➤</button></div>
+      <p class="chat-footer-note">Powered by JPS AI · School information bot</p>
     </div>
-    <!-- ===== END CHATBOT ===== -->
+  </div>
 
-    <!-- EmailJS SDK (for real email sending) -->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script src="script.js"></script>
-    <!-- Checking 1 -->
-    <!-- Checking 2 -->
-    <!-- Checking 3 -->
-  </body>
+  <script src="script.js"></script>
+</body>
 </html>
