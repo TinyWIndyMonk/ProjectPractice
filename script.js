@@ -24,9 +24,9 @@
  * ================================================
  */
 
-const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';    // ← replace this
-const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';    // ← replace this
-const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';   // ← replace this
+const EMAILJS_PUBLIC_KEY  = '2zxPzbUP8WLHIOBB7';   // ✅ configured
+const EMAILJS_SERVICE_ID  = 'service_0zj0g8m';   // ✅ configured
+const EMAILJS_TEMPLATE_ID = 'template_zzrcl65';  // ✅ configured
 
 // Detect if EmailJS has been configured
 const EMAIL_CONFIGURED =
