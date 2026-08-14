@@ -1,874 +1,377 @@
-/* =========================================================
-   JANAKALYAN PRIMARY SCHOOL
-   Main JavaScript
-   ========================================================= */
+/* ============================================================
+   JANAKALYAN PRIMARY SCHOOL — SCRIPT ENGINE
+   - Live Validation & FormSubmit.co AJAX Endpoint Integration
+   - Real-time Destination: sparshdhital.official@gmail.com
+   - Smooth Interactivity & Accessible Fallbacks
+============================================================ */
+
+"use strict";
 
 document.addEventListener("DOMContentLoaded", () => {
-  /* -----------------------------------------------------
-       LOADER
-    ----------------------------------------------------- */
-
-  const loader = document.getElementById("loader");
-
-  window.addEventListener("load", () => {
-    setTimeout(() => {
-      if (loader) {
-        loader.classList.add("hidden");
-      }
-    }, 700);
-  });
-
-  /* -----------------------------------------------------
-       HEADER / MOBILE NAVIGATION
-    ----------------------------------------------------- */
-
-  const header = document.getElementById("site-header");
-  const nav = document.getElementById("nav");
-  const navToggle = document.getElementById("nav-toggle");
-  const navLinks = document.querySelectorAll(".nav-link");
-
-  if (navToggle && nav) {
-    navToggle.addEventListener("click", () => {
-      const isOpen = nav.classList.toggle("open");
-
-      navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-    });
-  }
-
-  navLinks.forEach((link) => {
-    link.addEventListener("click", () => {
-      nav.classList.remove("open");
-
-      if (navToggle) {
-        navToggle.setAttribute("aria-expanded", "false");
-      }
-    });
-  });
-
-  /* -----------------------------------------------------
-       HEADER SCROLL EFFECT
-    ----------------------------------------------------- */
-
-  const handleScroll = () => {
-    if (header) {
-      if (window.scrollY > 40) {
-        header.classList.add("scrolled");
-      } else {
-        header.classList.remove("scrolled");
-      }
-    }
-
-    updateActiveNav();
-    updateBackToTop();
-  };
-
-  window.addEventListener("scroll", handleScroll);
-
-  /* -----------------------------------------------------
-       ACTIVE NAVIGATION
-    ----------------------------------------------------- */
-
-  function updateActiveNav() {
-    const sections = document.querySelectorAll("main section[id]");
-    let currentSection = "home";
-
-    sections.forEach((section) => {
-      const sectionTop = section.offsetTop - 130;
-
-      if (window.scrollY >= sectionTop) {
-        currentSection = section.id;
-      }
-    });
-
-    navLinks.forEach((link) => {
-      const href = link.getAttribute("href");
-
-      if (href === `#${currentSection}`) {
-        link.classList.add("active");
-      } else {
-        link.classList.remove("active");
-      }
-    });
-  }
-
-  /* -----------------------------------------------------
-       SCROLL REVEAL ANIMATION
-    ----------------------------------------------------- */
-
-  const revealElements = document.querySelectorAll(".reveal");
-
-  const revealObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    },
-    {
-      threshold: 0.12,
-    },
-  );
-
-  revealElements.forEach((element) => {
-    revealObserver.observe(element);
-  });
-
-  /* -----------------------------------------------------
-       COUNTER ANIMATION
-    ----------------------------------------------------- */
-
-  const counters = document.querySelectorAll("[data-target]");
-
-  const animateCounter = (counter) => {
-    const target = Number(counter.dataset.target);
-
-    if (Number.isNaN(target)) {
-      return;
-    }
-
-    const duration = 1500;
-    const startTime = performance.now();
-
-    const updateCounter = (currentTime) => {
-      const elapsed = currentTime - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-
-      // Ease-out animation
-      const easedProgress = 1 - Math.pow(1 - progress, 3);
-
-      const currentValue = Math.floor(easedProgress * target);
-
-      counter.textContent = currentValue.toLocaleString();
-
-      if (progress < 1) {
-        requestAnimationFrame(updateCounter);
-      } else {
-        counter.textContent = target.toLocaleString();
-      }
-    };
-
-    requestAnimationFrame(updateCounter);
-  };
-
-  const counterObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          animateCounter(entry.target);
-          counterObserver.unobserve(entry.target);
-        }
-      });
-    },
-    {
-      threshold: 0.5,
-    },
-  );
-
-  counters.forEach((counter) => {
-    counterObserver.observe(counter);
-  });
-
-  /* -----------------------------------------------------
-       BACK TO TOP
-    ----------------------------------------------------- */
-
-  const backToTop = document.getElementById("backToTop");
-
-  function updateBackToTop() {
-    if (!backToTop) {
-      return;
-    }
-
-    if (window.scrollY > 500) {
-      backToTop.classList.add("visible");
-    } else {
-      backToTop.classList.remove("visible");
-    }
-  }
-
-  if (backToTop) {
-    backToTop.addEventListener("click", () => {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth",
-      });
-    });
-  }
-
-  /* -----------------------------------------------------
-       CONTACT FORM
-    ----------------------------------------------------- */
-
-  const contactForm = document.getElementById("contactForm");
-  const submitBtn = document.getElementById("submitBtn");
-  const formStatus = document.getElementById("formStatus");
-
-  /*
-       EmailJS configuration.
-
-       Replace these three values with your EmailJS details
-       if you want the form to actually send emails.
-    */
-
-  const EMAILJS_PUBLIC_KEY = "YOUR_PUBLIC_KEY";
-  const EMAILJS_SERVICE_ID = "YOUR_SERVICE_ID";
-  const EMAILJS_TEMPLATE_ID = "YOUR_TEMPLATE_ID";
-
-  if (
-    typeof emailjs !== "undefined" &&
-    EMAILJS_PUBLIC_KEY !== "YOUR_PUBLIC_KEY"
-  ) {
-    emailjs.init({
-      publicKey: EMAILJS_PUBLIC_KEY,
-    });
-  }
-
-  if (contactForm) {
-    contactForm.addEventListener("submit", async (event) => {
-      event.preventDefault();
-
-      if (!formStatus || !submitBtn) {
-        return;
-      }
-
-      formStatus.textContent = "";
-      formStatus.className = "form-status";
-
-      const btnText = submitBtn.querySelector(".btn-text");
-      const spinner = submitBtn.querySelector(".btn-spinner");
-
-      if (btnText) {
-        btnText.style.display = "none";
-      }
-
-      if (spinner) {
-        spinner.style.display = "inline";
-      }
-
-      submitBtn.disabled = true;
-
-      try {
-        /*
-                   If EmailJS is configured, send the form.
-                */
-
-        if (
-          typeof emailjs !== "undefined" &&
-          EMAILJS_PUBLIC_KEY !== "YOUR_PUBLIC_KEY" &&
-          EMAILJS_SERVICE_ID !== "YOUR_SERVICE_ID" &&
-          EMAILJS_TEMPLATE_ID !== "YOUR_TEMPLATE_ID"
-        ) {
-          await emailjs.sendForm(
-            EMAILJS_SERVICE_ID,
-            EMAILJS_TEMPLATE_ID,
-            contactForm,
-          );
-
-          formStatus.textContent =
-            "Thank you! Your enquiry has been sent successfully.";
-
-          formStatus.classList.add("success");
-
-          contactForm.reset();
-        } else {
-          /*
-                       Demo mode when EmailJS isn't configured.
-                    */
-
-          await new Promise((resolve) => setTimeout(resolve, 700));
-
-          formStatus.textContent =
-            "Your enquiry has been received. Please configure EmailJS to send it by email.";
-
-          formStatus.classList.add("success");
-
-          contactForm.reset();
-        }
-      } catch (error) {
-        console.error("EmailJS Error:", error);
-
-        formStatus.textContent =
-          "Sorry, something went wrong. Please try again.";
-
-        formStatus.classList.add("error");
-      } finally {
-        if (btnText) {
-          btnText.style.display = "inline";
-        }
-
-        if (spinner) {
-          spinner.style.display = "none";
-        }
-
-        submitBtn.disabled = false;
-      }
-    });
-  }
-
-  /* -----------------------------------------------------
-       AI CHATBOT
-    ----------------------------------------------------- */
-
-  const chatToggle = document.getElementById("chatToggle");
-  const chatWindow = document.getElementById("chatWindow");
-  const chatClose = document.getElementById("chatClose");
-  const chatMessages = document.getElementById("chatMessages");
-  const chatInput = document.getElementById("chatInput");
-  const chatSend = document.getElementById("chatSend");
-  const chatBadge = document.getElementById("chatBadge");
-
-  const openIcon = document.querySelector(".open-icon");
-  const closeIcon = document.querySelector(".close-icon");
-
-  let chatInitialized = false;
-
-  /* -----------------------------------------------------
-       SCHOOL INFORMATION
-    ----------------------------------------------------- */
-
-  const schoolInfo = {
-    name: "Janakalyan Primary School",
-
-    phone: "+91 98765 43210",
-
-    email: "info@janakalyanschool.edu",
-
-    address: "123 School Road, Janakalyan Nagar, Maharashtra – 400001",
-
-    timings: "Monday to Saturday, 8:00 AM to 4:00 PM",
-
-    admission:
-      "Admissions are open for the 2026–27 academic session. Please contact the school office for admission requirements and available seats.",
-
-    courses:
-      "We offer primary education along with science and discovery, digital learning, arts and culture, sports and wellness, and library and reading activities.",
-
-    facilities:
-      "Our school provides classrooms, digital learning facilities, science activities, library resources, sports and wellness activities, arts and cultural programs.",
-
-    fees: "For the latest fee structure, please contact the school office at +91 98765 43210.",
-
-    principal: "Dr. Sunita Sharma",
-
-    experience: "The school has more than 28 years of educational experience.",
-
-    students: "The school currently has more than 850 students.",
-
-    teachers: "The school has more than 45 teachers and staff members.",
-  };
-
-  /* -----------------------------------------------------
-       CHATBOT RESPONSES
-    ----------------------------------------------------- */
-
-  function getBotResponse(message) {
-    const text = message.toLowerCase().trim();
-
-    /* Greetings */
-
-    if (
-      text.includes("hello") ||
-      text.includes("hi") ||
-      text.includes("hey") ||
-      text.includes("namaste")
-    ) {
-      return `
-                Hello! 👋<br><br>
-                Welcome to <strong>${schoolInfo.name}</strong>.
-                How can I help you today?
-            `;
-    }
-
-    /* Admissions */
-
-    if (
-      text.includes("admission") ||
-      text.includes("admissions") ||
-      text.includes("enroll") ||
-      text.includes("enrollment") ||
-      text.includes("apply")
-    ) {
-      return `
-                📋 <strong>Admissions</strong><br><br>
-                ${schoolInfo.admission}<br><br>
-                You can also call us at
-                <strong>${schoolInfo.phone}</strong>.
-            `;
-    }
-
-    /* Courses / Academics */
-
-    if (
-      text.includes("course") ||
-      text.includes("courses") ||
-      text.includes("academic") ||
-      text.includes("study") ||
-      text.includes("class")
-    ) {
-      return `
-                📚 <strong>Academics</strong><br><br>
-                ${schoolInfo.courses}
-            `;
-    }
-
-    /* Facilities */
-
-    if (
-      text.includes("facility") ||
-      text.includes("facilities") ||
-      text.includes("library") ||
-      text.includes("laboratory") ||
-      text.includes("lab") ||
-      text.includes("playground")
-    ) {
-      return `
-                🏫 <strong>School Facilities</strong><br><br>
-                ${schoolInfo.facilities}
-            `;
-    }
-
-    /* Timings */
-
-    if (
-      text.includes("time") ||
-      text.includes("timing") ||
-      text.includes("timings") ||
-      text.includes("hours") ||
-      text.includes("open")
-    ) {
-      return `
-                🕒 <strong>School Timings</strong><br><br>
-                ${schoolInfo.timings}
-            `;
-    }
-
-    /* Fees */
-
-    if (
-      text.includes("fee") ||
-      text.includes("fees") ||
-      text.includes("cost") ||
-      text.includes("tuition")
-    ) {
-      return `
-                💰 <strong>Fee Structure</strong><br><br>
-                ${schoolInfo.fees}
-            `;
-    }
-
-    /* Contact */
-
-    if (
-      text.includes("contact") ||
-      text.includes("phone") ||
-      text.includes("number") ||
-      text.includes("email") ||
-      text.includes("address") ||
-      text.includes("location")
-    ) {
-      return `
-                📞 <strong>Contact Us</strong><br><br>
-
-                <strong>Phone:</strong>
-                ${schoolInfo.phone}<br>
-
-                <strong>Email:</strong>
-                ${schoolInfo.email}<br>
-
-                <strong>Address:</strong>
-                ${schoolInfo.address}
-            `;
-    }
-
-    /* Principal */
-
-    if (
-      text.includes("principal") ||
-      text.includes("head") ||
-      text.includes("director")
-    ) {
-      return `
-                👩‍🏫 <strong>Principal</strong><br><br>
-                Our principal is
-                <strong>${schoolInfo.principal}</strong>.
-            `;
-    }
-
-    /* Students */
-
-    if (text.includes("student") || text.includes("students")) {
-      return `
-                👨‍🎓 <strong>Students</strong><br><br>
-                ${schoolInfo.students}
-            `;
-    }
-
-    /* Teachers */
-
-    if (
-      text.includes("teacher") ||
-      text.includes("teachers") ||
-      text.includes("staff") ||
-      text.includes("faculty")
-    ) {
-      return `
-                👩‍🏫 <strong>Faculty & Staff</strong><br><br>
-                ${schoolInfo.teachers}
-            `;
-    }
-
-    /* About school */
-
-    if (
-      text.includes("about") ||
-      text.includes("school") ||
-      text.includes("janakalyan")
-    ) {
-      return `
-                🏫 <strong>${schoolInfo.name}</strong><br><br>
-
-                Janakalyan Primary School is focused on
-                quality education, strong values, holistic
-                development and a safe learning environment.
-                <br><br>
-                We have more than
-                <strong>${schoolInfo.experience}</strong>
-            `;
-    }
-
-    /* Thank you */
-
-    if (text.includes("thank") || text.includes("thanks")) {
-      return `
-                You're very welcome! 😊<br><br>
-                If you have any other questions about the
-                school, feel free to ask.
-            `;
-    }
-
-    /* Default response */
-
-    return `
-            I'm here to help with information about
-            <strong>${schoolInfo.name}</strong>.
-
-            <br><br>
-
-            You can ask me about:
-
-            <br><br>
-
-            📋 Admissions<br>
-            📚 Courses<br>
-            🏫 Facilities<br>
-            🕒 School timings<br>
-            💰 Fees<br>
-            📞 Contact information<br>
-            👩‍🏫 Faculty
-        `;
-  }
-
-  /* -----------------------------------------------------
-       ADD CHAT MESSAGE
-    ----------------------------------------------------- */
-
-  function addMessage(message, type = "bot") {
-    if (!chatMessages) {
-      return;
-    }
-
-    const wrapper = document.createElement("div");
-
-    wrapper.className = type === "user" ? "msg user" : "msg";
-
-    if (type === "bot") {
-      const avatar = document.createElement("div");
-
-      avatar.className = "msg-avatar";
-
-      avatar.textContent = "🏫";
-
-      wrapper.appendChild(avatar);
-    }
-
-    const bubble = document.createElement("div");
-
-    bubble.className = "msg-bubble";
-
-    bubble.innerHTML = message;
-
-    wrapper.appendChild(bubble);
-
-    chatMessages.appendChild(wrapper);
-
-    chatMessages.scrollTop = chatMessages.scrollHeight;
-  }
-
-  /* -----------------------------------------------------
-       TYPING INDICATOR
-    ----------------------------------------------------- */
-
-  function showTyping() {
-    if (!chatMessages) {
-      return null;
-    }
-
-    const wrapper = document.createElement("div");
-
-    wrapper.className = "msg";
-    wrapper.id = "typingMessage";
-
-    const avatar = document.createElement("div");
-
-    avatar.className = "msg-avatar";
-
-    avatar.textContent = "🏫";
-
-    const indicator = document.createElement("div");
-
-    indicator.className = "typing-indicator";
-
-    indicator.innerHTML = `
-            <span class="typing-dot"></span>
-            <span class="typing-dot"></span>
-            <span class="typing-dot"></span>
-        `;
-
-    wrapper.appendChild(avatar);
-    wrapper.appendChild(indicator);
-
-    chatMessages.appendChild(wrapper);
-
-    chatMessages.scrollTop = chatMessages.scrollHeight;
-
-    return wrapper;
-  }
-
-  function removeTyping() {
-    const typing = document.getElementById("typingMessage");
-
-    if (typing) {
-      typing.remove();
-    }
-  }
-
-  /* -----------------------------------------------------
-       SEND CHAT MESSAGE
-    ----------------------------------------------------- */
-
-  function sendChatMessage() {
-    if (!chatInput) {
-      return;
-    }
-
-    const message = chatInput.value.trim();
-
-    if (!message) {
-      return;
-    }
-
-    addMessage(escapeHTML(message), "user");
-
-    chatInput.value = "";
-
-    const typing = showTyping();
-
-    setTimeout(() => {
-      if (typing) {
-        removeTyping();
-      }
-
-      const response = getBotResponse(message);
-
-      addMessage(response, "bot");
-    }, 600);
-  }
-
-  /* -----------------------------------------------------
-       HTML ESCAPE
-    ----------------------------------------------------- */
-
-  function escapeHTML(text) {
-    const div = document.createElement("div");
-
-    div.textContent = text;
-
-    return div.innerHTML;
-  }
-
-  /* -----------------------------------------------------
-       OPEN CHAT
-    ----------------------------------------------------- */
-
-  function openChat() {
-    if (!chatWindow) {
-      return;
-    }
-
-    chatWindow.hidden = false;
-
-    if (chatToggle) {
-      chatToggle.setAttribute("aria-expanded", "true");
-    }
-
-    if (openIcon) {
-      openIcon.style.display = "none";
-    }
-
-    if (closeIcon) {
-      closeIcon.style.display = "inline";
-    }
-
-    if (chatBadge) {
-      chatBadge.classList.add("hidden");
-    }
-
-    if (!chatInitialized) {
-      addMessage(`
-                Hello! 👋<br><br>
-
-                Welcome to
-                <strong>${schoolInfo.name}</strong>.
-
-                I'm the school assistant.
-                How can I help you?
-            `);
-
-      chatInitialized = true;
-    }
-
-    setTimeout(() => {
-      if (chatInput) {
-        chatInput.focus();
-      }
-    }, 100);
-  }
-
-  /* -----------------------------------------------------
-       CLOSE CHAT
-    ----------------------------------------------------- */
-
-  function closeChat() {
-    if (!chatWindow) {
-      return;
-    }
-
-    chatWindow.hidden = true;
-
-    if (chatToggle) {
-      chatToggle.setAttribute("aria-expanded", "false");
-    }
-
-    if (openIcon) {
-      openIcon.style.display = "inline";
-    }
-
-    if (closeIcon) {
-      closeIcon.style.display = "none";
-    }
-  }
-
-  /* -----------------------------------------------------
-       CHAT EVENT LISTENERS
-    ----------------------------------------------------- */
-
-  if (chatToggle) {
-    chatToggle.addEventListener("click", () => {
-      if (chatWindow.hidden) {
-        openChat();
-      } else {
-        closeChat();
-      }
-    });
-  }
-
-  if (chatClose) {
-    chatClose.addEventListener("click", closeChat);
-  }
-
-  if (chatSend) {
-    chatSend.addEventListener("click", sendChatMessage);
-  }
-
-  if (chatInput) {
-    chatInput.addEventListener("keydown", (event) => {
-      if (event.key === "Enter") {
-        event.preventDefault();
-
-        sendChatMessage();
-      }
-    });
-  }
-
-  /* -----------------------------------------------------
-       QUICK REPLIES
-    ----------------------------------------------------- */
-
-  const quickReplies = document.querySelectorAll(".quick-reply");
-
-  quickReplies.forEach((button) => {
-    button.addEventListener("click", () => {
-      const message = button.dataset.msg;
-
-      if (!message) {
-        return;
-      }
-
-      if (chatInput) {
-        chatInput.value = message;
-      }
-
-      sendChatMessage();
-    });
-  });
-
-  /* -----------------------------------------------------
-       CLOSE CHAT WITH ESCAPE
-    ----------------------------------------------------- */
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && chatWindow && !chatWindow.hidden) {
-      closeChat();
-    }
-  });
-
-  /* -----------------------------------------------------
-       SMOOTH ANCHOR SCROLLING
-    ----------------------------------------------------- */
-
-  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-    anchor.addEventListener("click", (event) => {
-      const targetID = anchor.getAttribute("href");
-
-      if (!targetID || targetID === "#") {
-        return;
-      }
-
-      const target = document.querySelector(targetID);
-
-      if (!target) {
-        return;
-      }
-
-      event.preventDefault();
-
-      const headerHeight = header ? header.offsetHeight : 0;
-
-      const targetPosition =
-        target.getBoundingClientRect().top + window.scrollY - headerHeight - 10;
-
-      window.scrollTo({
-        top: targetPosition,
-        behavior: "smooth",
-      });
-    });
-  });
-
-  /* -----------------------------------------------------
-       INITIAL STATE
-    ----------------------------------------------------- */
-
-  handleScroll();
+  initCurrentYear();
+  initMobileMenu();
+  initHeader();
+  initScrollReveal();
+  initBackToTop();
+  initContactForm();
+  initChatbot();
+  initActiveNavigation();
 });
+
+/* ============================================================
+   CURRENT YEAR
+============================================================ */
+function initCurrentYear() {
+  const yearEls = document.querySelectorAll("#current-year");
+  const year = new Date().getFullYear();
+  yearEls.forEach((el) => (el.textContent = year));
+}
+
+/* ============================================================
+   MOBILE NAVIGATION MENU
+============================================================ */
+function initMobileMenu() {
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+  const openIcon = document.getElementById("menu-open-icon");
+  const closeIcon = document.getElementById("menu-close-icon");
+
+  if (!toggle || !menu) return;
+
+  function toggleDrawer() {
+    const isHidden = menu.classList.toggle("hidden");
+    toggle.setAttribute("aria-expanded", !isHidden);
+    if (openIcon && closeIcon) {
+      openIcon.classList.toggle("hidden", !isHidden);
+      closeIcon.classList.toggle("hidden", isHidden);
+    }
+  }
+
+  toggle.addEventListener("click", toggleDrawer);
+
+  menu.querySelectorAll(".mobile-link").forEach((link) => {
+    link.addEventListener("click", () => {
+      menu.classList.add("hidden");
+      toggle.setAttribute("aria-expanded", "false");
+      if (openIcon && closeIcon) {
+        openIcon.classList.remove("hidden");
+        closeIcon.classList.add("hidden");
+      }
+    });
+  });
+}
+
+/* ============================================================
+   STICKY HEADER EFFECTS
+============================================================ */
+function initHeader() {
+  const header = document.getElementById("site-header");
+  if (!header) return;
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (window.scrollY > 20) {
+        header.classList.add("py-1");
+      } else {
+        header.classList.remove("py-1");
+      }
+    },
+    { passive: true },
+  );
+}
+
+/* ============================================================
+   INTERSECTION OBSERVER FOR SCROLL REVEAL
+============================================================ */
+function initScrollReveal() {
+  const elements = document.querySelectorAll("[data-reveal]");
+  if (!elements.length) return;
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    elements.forEach((el) => el.classList.add("revealed"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("revealed");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.1 },
+  );
+
+  elements.forEach((el) => observer.observe(el));
+}
+
+/* ============================================================
+   BACK TO TOP BUTTON
+============================================================ */
+function initBackToTop() {
+  const btn = document.getElementById("back-to-top");
+  if (!btn) return;
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (window.scrollY > 400) {
+        btn.classList.remove(
+          "pointer-events-none",
+          "opacity-0",
+          "translate-y-4",
+        );
+        btn.classList.add("opacity-100", "translate-y-0");
+      } else {
+        btn.classList.add("pointer-events-none", "opacity-0", "translate-y-4");
+        btn.classList.remove("opacity-100", "translate-y-0");
+      }
+    },
+    { passive: true },
+  );
+
+  btn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
+/* ============================================================
+   CONTACT FORM VALIDATION & SUBMISSION
+============================================================ */
+function initContactForm() {
+  const form = document.getElementById("contact-form");
+  if (!form) return;
+
+  const nameInput = document.getElementById("name");
+  const emailInput = document.getElementById("email");
+  const messageInput = document.getElementById("message");
+  const submitBtn = document.getElementById("contact-submit");
+  const submitText = document.getElementById("contact-submit-text");
+  const submitSpinner = document.getElementById("contact-submit-spinner");
+  const formStatus = document.getElementById("form-status");
+
+  const nameError = document.getElementById("name-error");
+  const emailError = document.getElementById("email-error");
+  const messageError = document.getElementById("message-error");
+
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function setFieldError(input, errorEl, msg) {
+    input.classList.add("border-rose-400", "ring-1", "ring-rose-400");
+    input.setAttribute("aria-invalid", "true");
+    if (errorEl) {
+      errorEl.textContent = msg;
+      errorEl.classList.remove("hidden");
+    }
+  }
+
+  function clearFieldError(input, errorEl) {
+    input.classList.remove("border-rose-400", "ring-1", "ring-rose-400");
+    input.removeAttribute("aria-invalid");
+    if (errorEl) {
+      errorEl.textContent = "";
+      errorEl.classList.add("hidden");
+    }
+  }
+
+  function validate() {
+    let isValid = true;
+
+    if (!nameInput.value.trim() || nameInput.value.trim().length < 2) {
+      setFieldError(
+        nameInput,
+        nameError,
+        "Please provide your full name (at least 2 characters).",
+      );
+      isValid = false;
+    } else {
+      clearFieldError(nameInput, nameError);
+    }
+
+    if (!emailRegex.test(emailInput.value.trim())) {
+      setFieldError(
+        emailInput,
+        emailError,
+        "Please enter a valid email address.",
+      );
+      isValid = false;
+    } else {
+      clearFieldError(emailInput, emailError);
+    }
+
+    if (!messageInput.value.trim() || messageInput.value.trim().length < 8) {
+      setFieldError(
+        messageInput,
+        messageError,
+        "Please enter your message (at least 8 characters).",
+      );
+      isValid = false;
+    } else {
+      clearFieldError(messageInput, messageError);
+    }
+
+    return isValid;
+  }
+
+  // Real-time input listeners
+  [nameInput, emailInput, messageInput].forEach((input) => {
+    input.addEventListener("input", () => {
+      if (input === nameInput && nameInput.value.trim().length >= 2)
+        clearFieldError(nameInput, nameError);
+      if (input === emailInput && emailRegex.test(emailInput.value.trim()))
+        clearFieldError(emailInput, emailError);
+      if (input === messageInput && messageInput.value.trim().length >= 8)
+        clearFieldError(messageInput, messageError);
+    });
+  });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    if (!validate()) return;
+
+    // Loading State
+    submitBtn.disabled = true;
+    submitText.textContent = "Sending Enquiry...";
+    submitSpinner.classList.remove("hidden");
+    formStatus.classList.add("hidden");
+
+    const formData = new FormData(form);
+
+    try {
+      /* FormSubmit AJAX Endpoint targeting sparshdhital.official@gmail.com */
+      const response = await fetch(
+        "https://formsubmit.co/ajax/sparshdhital.official@gmail.com",
+        {
+          method: "POST",
+          headers: {
+            Accept: "application/json",
+          },
+          body: formData,
+        },
+      );
+
+      if (!response.ok)
+        throw new Error("Submission network response was not ok");
+
+      // Success Display
+      formStatus.className =
+        "rounded-xl border border-emerald-400/30 bg-emerald-500/10 p-3.5 text-center text-sm font-medium text-emerald-200";
+      formStatus.textContent =
+        "✓ Thank you! Your enquiry has been received. We will get back to you shortly.";
+      formStatus.classList.remove("hidden");
+
+      form.reset();
+    } catch (err) {
+      // Error Display
+      formStatus.className =
+        "rounded-xl border border-rose-400/30 bg-rose-500/10 p-3.5 text-center text-sm font-medium text-rose-200";
+      formStatus.textContent =
+        "⚠ Message could not be sent. Please email directly to sparshdhital.official@gmail.com";
+      formStatus.classList.remove("hidden");
+    } finally {
+      submitBtn.disabled = false;
+      submitText.textContent = "Send Enquiry";
+      submitSpinner.classList.add("hidden");
+    }
+  });
+}
+
+/* ============================================================
+   ACCESSIBLE CHATBOT LOGIC
+============================================================ */
+function initChatbot() {
+  const toggle = document.getElementById("chatbot-toggle");
+  const bot = document.getElementById("chatbot");
+  const close = document.getElementById("chatbot-close");
+  const form = document.getElementById("chatbot-form");
+  const input = document.getElementById("chatbot-input");
+  const msgBox = document.getElementById("chatbot-messages");
+
+  if (!toggle || !bot) return;
+
+  toggle.addEventListener("click", () => bot.classList.toggle("hidden"));
+  if (close) close.addEventListener("click", () => bot.classList.add("hidden"));
+
+  function replyBot(query) {
+    const q = query.toLowerCase();
+    let reply =
+      "I can assist with admissions, academics, faculty, and timings. You can also write directly to sparshdhital.official@gmail.com.";
+
+    if (
+      q.includes("admission") ||
+      q.includes("apply") ||
+      q.includes("enroll")
+    ) {
+      reply =
+        "Admissions for the upcoming academic session are open! Please submit the contact form below or email us.";
+    } else if (q.includes("fee") || q.includes("cost")) {
+      reply =
+        "Our fee structure is transparent and inclusive. Please submit an enquiry to receive the complete breakdown.";
+    } else if (q.includes("time") || q.includes("hour")) {
+      reply = "School hours are Monday through Friday from 8:30 AM to 3:30 PM.";
+    } else if (q.includes("hi") || q.includes("hello")) {
+      reply =
+        "Hello there! How can I assist you with Janakalyan Primary School today?";
+    }
+
+    const botMsg = document.createElement("div");
+    botMsg.className = "rounded-xl bg-white/5 p-2.5 text-slate-200";
+    botMsg.textContent = reply;
+    msgBox.appendChild(botMsg);
+    msgBox.scrollTop = msgBox.scrollHeight;
+  }
+
+  if (form && input) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = input.value.trim();
+      if (!val) return;
+
+      const userMsg = document.createElement("div");
+      userMsg.className =
+        "ml-auto rounded-xl bg-indigo-600 p-2.5 text-white max-w-[85%]";
+      userMsg.textContent = val;
+      msgBox.appendChild(userMsg);
+
+      input.value = "";
+      msgBox.scrollTop = msgBox.scrollHeight;
+
+      setTimeout(() => replyBot(val), 400);
+    });
+  }
+}
+
+/* ============================================================
+   ACTIVE NAVIGATION OBSERVER
+============================================================ */
+function initActiveNavigation() {
+  const sections = document.querySelectorAll("[data-section]");
+  const links = document.querySelectorAll("[data-nav-link]");
+  if (!sections.length || !links.length) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute("id");
+          links.forEach((link) => {
+            if (link.getAttribute("href") === `#${id}`) {
+              link.classList.add("text-indigo-400", "font-bold");
+              link.classList.remove("text-slate-300");
+            } else {
+              link.classList.remove("text-indigo-400", "font-bold");
+              link.classList.add("text-slate-300");
+            }
+          });
+        }
+      });
+    },
+    { threshold: 0.3 },
+  );
+
+  sections.forEach((sec) => observer.observe(sec));
+}

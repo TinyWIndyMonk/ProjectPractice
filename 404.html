@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="404 — Page Not Found | Janakalyan Primary School">
+  <meta name="theme-color" content="#070d1e">
+  <meta name="color-scheme" content="dark">
+
+  <title>404 - Page Not Found | Janakalyan Primary School</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["DM Sans", "sans-serif"],
+            display: ["Playfair Display", "serif"]
+          },
+          colors: {
+            brand: {
+              navy: "#070d1e",
+              dark: "#0b1530",
+              card: "#0f1c3f"
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    html { background: #070d1e; }
+    body { font-family: "DM Sans", sans-serif; }
+    .font-display { font-family: "Playfair Display", serif; }
+
+    .grid-pattern {
+      background-image: 
+        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #a5b4fc 0%, #38bdf8 50%, #818cf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+
+<body class="relative flex min-h-screen flex-col justify-between overflow-x-hidden bg-brand-navy text-slate-100 antialiased">
+
+  <!-- Background decorative glows -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="grid-pattern absolute inset-0 opacity-40"></div>
+    <div class="absolute -top-40 left-1/2 -translate-x-1/2 h-[500px] w-[500px] rounded-full bg-indigo-600/15 blur-[140px]"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="px-4 pt-6 sm:px-8">
+    <div class="mx-auto max-w-7xl flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-indigo-600 to-cyan-400 font-bold text-white shadow-lg">
+          J
+        </div>
+        <div>
+          <span class="block text-sm font-bold tracking-wide text-white">Janakalyan</span>
+          <span class="block text-[11px] text-slate-400">Primary School</span>
+        </div>
+      </a>
+
+      <a href="index.html" class="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-slate-200 hover:bg-white/10 hover:text-white transition">
+        ← Back to Campus Home
+      </a>
+    </div>
+  </header>
+
+  <!-- 404 Main Box -->
+  <main class="flex flex-1 items-center px-4 py-16 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/20 bg-indigo-500/10 px-3.5 py-1.5 text-xs font-semibold text-indigo-300">
+        Error 404
+      </div>
+
+      <h1 class="font-display mt-6 text-7xl font-extrabold tracking-tight sm:text-9xl">
+        4<span class="gradient-text">0</span>4
+      </h1>
+
+      <h2 class="font-display mt-4 text-2xl font-bold sm:text-3xl text-white">
+        This classroom seems to be empty.
+      </h2>
+
+      <p class="mt-4 text-base leading-relaxed text-slate-300">
+        The link you followed may be broken or the page has moved. Let's get you back on track to explore Janakalyan Primary School.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row justify-center gap-3">
+        <a href="index.html" class="inline-flex items-center justify-center rounded-xl bg-indigo-600 hover:bg-indigo-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-indigo-600/30 transition duration-200">
+          Return to Home Page
+        </a>
+        <a href="index.html#contact" class="inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/5 px-6 py-3.5 text-sm font-bold text-white hover:bg-white/10 transition duration-200">
+          Contact School Office
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 px-4 py-6 text-center text-xs text-slate-500 sm:px-8">
+    <p>© <span id="current-year">2026</span> Janakalyan Primary School. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
