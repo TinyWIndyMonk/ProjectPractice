@@ -1,587 +1,1071 @@
 <!doctype html>
 <html lang="en" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Janakalyan Primary School — Nurturing curious minds, building character, and shaping future leaders.">
-  <meta name="theme-color" content="#070d1e">
-  <meta name="color-scheme" content="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Janakalyan Primary School — Nurturing curious minds, building character, and shaping future leaders."
+    />
+    <meta name="theme-color" content="#070d1e" />
+    <meta name="color-scheme" content="dark" />
 
-  <title>Janakalyan Primary School | Learn. Grow. Lead.</title>
+    <title>Janakalyan Primary School | Learn. Grow. Lead.</title>
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ["DM Sans", "sans-serif"],
-            display: ["Playfair Display", "serif"]
-          },
-          colors: {
-            brand: {
-              navy: "#070d1e",
-              dark: "#0b1530",
-              card: "#0f1c3f",
-              accent: "#6366f1",
-              teal: "#06b6d4",
-              amber: "#f59e0b",
-              rose: "#f43f5e"
-            }
-          },
-          boxShadow: {
-            glow: "0 0 50px -10px rgba(99, 102, 241, 0.25)",
-            "glow-teal": "0 0 50px -10px rgba(6, 182, 212, 0.25)"
-          },
-          animation: {
-            "float-slow": "floatSlow 7s ease-in-out infinite",
-            "pulse-slow": "pulseSlow 5s ease-in-out infinite",
-            "gradient-shift": "gradientShift 8s ease infinite"
-          },
-          keyframes: {
-            floatSlow: {
-              "0%, 100%": { transform: "translateY(0)" },
-              "50%": { transform: "translateY(-12px)" }
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["DM Sans", "sans-serif"],
+              display: ["Playfair Display", "serif"],
             },
-            pulseSlow: {
-              "0%, 100%": { opacity: "0.4" },
-              "50%": { opacity: "0.8" }
+            colors: {
+              brand: {
+                navy: "#070d1e",
+                dark: "#0b1530",
+                card: "#0f1c3f",
+                accent: "#6366f1",
+                teal: "#06b6d4",
+                amber: "#f59e0b",
+                rose: "#f43f5e",
+              },
             },
-            gradientShift: {
-              "0%, 100%": { backgroundPosition: "0% 50%" },
-              "50%": { backgroundPosition: "100% 50%" }
-            }
-          }
-        }
+            boxShadow: {
+              glow: "0 0 50px -10px rgba(99, 102, 241, 0.25)",
+              "glow-teal": "0 0 50px -10px rgba(6, 182, 212, 0.25)",
+            },
+            animation: {
+              "float-slow": "floatSlow 7s ease-in-out infinite",
+              "pulse-slow": "pulseSlow 5s ease-in-out infinite",
+              "gradient-shift": "gradientShift 8s ease infinite",
+            },
+            keyframes: {
+              floatSlow: {
+                "0%, 100%": { transform: "translateY(0)" },
+                "50%": { transform: "translateY(-12px)" },
+              },
+              pulseSlow: {
+                "0%, 100%": { opacity: "0.4" },
+                "50%": { opacity: "0.8" },
+              },
+              gradientShift: {
+                "0%, 100%": { backgroundPosition: "0% 50%" },
+                "50%": { backgroundPosition: "100% 50%" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      html {
+        background: #070d1e;
+        color-scheme: dark;
       }
-    };
-  </script>
+      body {
+        font-family: "DM Sans", sans-serif;
+      }
+      .font-display {
+        font-family: "Playfair Display", serif;
+      }
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+      /* Technical grid pattern */
+      .grid-pattern {
+        background-image:
+          linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.04) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.04) 1px,
+            transparent 1px
+          );
+        background-size: 40px 40px;
+      }
 
-  <style>
-    html { background: #070d1e; color-scheme: dark; }
-    body { font-family: "DM Sans", sans-serif; }
-    .font-display { font-family: "Playfair Display", serif; }
+      /* Refined scholastic gradient text */
+      .gradient-text {
+        background: linear-gradient(
+          135deg,
+          #a5b4fc 0%,
+          #38bdf8 50%,
+          #818cf8 100%
+        );
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: gradientShift 6s ease infinite;
+      }
 
-    /* Technical grid pattern */
-    .grid-pattern {
-      background-image: 
-        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
-      background-size: 40px 40px;
-    }
+      /* Smooth glass surface */
+      .glass-card {
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.05),
+          rgba(255, 255, 255, 0.015)
+        );
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
 
-    /* Refined scholastic gradient text */
-    .gradient-text {
-      background: linear-gradient(135deg, #a5b4fc 0%, #38bdf8 50%, #818cf8 100%);
-      background-size: 200% auto;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: gradientShift 6s ease infinite;
-    }
+      [data-reveal] {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 0.6s ease-out,
+          transform 0.6s ease-out;
+      }
 
-    /* Smooth glass surface */
-    .glass-card {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015));
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
+      [data-reveal].revealed {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
 
-    [data-reveal] {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-    }
+  <body
+    class="relative min-h-screen overflow-x-hidden bg-brand-navy text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-white"
+  >
+    <!-- Skip link for accessibility -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-slate-900 focus:font-bold shadow-lg"
+    >
+      Skip to main content
+    </a>
 
-    [data-reveal].revealed {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  </style>
-</head>
-
-<body class="relative min-h-screen overflow-x-hidden bg-brand-navy text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-white">
-
-  <!-- Skip link for accessibility -->
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-slate-900 focus:font-bold shadow-lg">
-    Skip to main content
-  </a>
-
-  <!-- Ambient background glow layers -->
-  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-    <div class="grid-pattern absolute inset-0 opacity-40"></div>
-    <div class="absolute -top-40 left-1/4 h-[500px] w-[500px] rounded-full bg-indigo-600/15 blur-[140px] animate-pulse-slow"></div>
-    <div class="absolute top-1/3 -right-40 h-[550px] w-[550px] rounded-full bg-cyan-600/10 blur-[150px]"></div>
-    <div class="absolute -bottom-40 left-10 h-[500px] w-[500px] rounded-full bg-blue-700/15 blur-[130px]"></div>
-  </div>
-
-  <!-- Header -->
-  <header id="site-header" class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <nav id="main-navigation" class="mt-3 sm:mt-4 flex min-h-16 items-center justify-between rounded-2xl border border-white/10 bg-brand-navy/80 px-4 sm:px-6 shadow-xl backdrop-blur-xl">
-        
-        <!-- Logo -->
-        <a href="#home" class="group flex items-center gap-3" aria-label="Janakalyan Primary School Home">
-          <div class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-cyan-400 font-bold text-white shadow-lg shadow-indigo-500/25 transition-transform group-hover:scale-105">
-            J
-          </div>
-          <div>
-            <span class="block text-sm font-bold tracking-wide text-white">Janakalyan</span>
-            <span class="block text-[11px] font-medium text-slate-400">Primary School</span>
-          </div>
-        </a>
-
-        <!-- Desktop Nav Links -->
-        <div class="hidden items-center gap-8 lg:flex">
-          <a href="#about" data-nav-link class="text-sm font-medium text-slate-300 hover:text-white transition-colors">About</a>
-          <a href="#academics" data-nav-link class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Academics</a>
-          <a href="#faculty" data-nav-link class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Faculty</a>
-          <a href="#life" data-nav-link class="text-sm font-medium text-slate-300 hover:text-white transition-colors">School Life</a>
-          <a href="#contact" data-nav-link class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Contact</a>
-        </div>
-
-        <!-- Desktop CTA -->
-        <div class="hidden sm:flex items-center gap-3">
-          <a href="#contact" class="rounded-xl bg-indigo-600 hover:bg-indigo-500 px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-indigo-600/30 transition duration-200 hover:-translate-y-0.5">
-            Enquire Now
-          </a>
-        </div>
-
-        <!-- Mobile Menu Toggle -->
-        <button id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle Menu" class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 hover:bg-white/10 transition lg:hidden">
-          <svg id="menu-open-icon" class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-          <svg id="menu-close-icon" class="hidden h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-        </button>
-      </nav>
-
-      <!-- Mobile Navigation Drawer -->
-      <div id="mobile-menu" aria-hidden="true" class="mt-2 hidden rounded-2xl border border-white/10 bg-brand-dark/95 p-4 shadow-2xl backdrop-blur-2xl lg:hidden">
-        <div class="flex flex-col gap-2">
-          <a href="#about" class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white">About</a>
-          <a href="#academics" class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white">Academics</a>
-          <a href="#faculty" class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white">Faculty</a>
-          <a href="#life" class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white">School Life</a>
-          <a href="#contact" class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white">Contact</a>
-          <a href="#contact" class="mobile-link mt-2 rounded-xl bg-indigo-600 text-center py-2.5 text-sm font-bold text-white">Enquire Now</a>
-        </div>
-      </div>
+    <!-- Ambient background glow layers -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+    >
+      <div class="grid-pattern absolute inset-0 opacity-40"></div>
+      <div
+        class="absolute -top-40 left-1/4 h-[500px] w-[500px] rounded-full bg-indigo-600/15 blur-[140px] animate-pulse-slow"
+      ></div>
+      <div
+        class="absolute top-1/3 -right-40 h-[550px] w-[550px] rounded-full bg-cyan-600/10 blur-[150px]"
+      ></div>
+      <div
+        class="absolute -bottom-40 left-10 h-[500px] w-[500px] rounded-full bg-blue-700/15 blur-[130px]"
+      ></div>
     </div>
-  </header>
 
-  <!-- Main Content -->
-  <main id="main-content" class="relative">
-
-    <!-- HERO SECTION -->
-    <section id="home" class="scroll-mt-28 px-4 pt-28 pb-16 sm:px-6 sm:pt-36 sm:pb-24 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div class="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-brand-card via-brand-dark to-brand-navy p-8 sm:p-12 lg:p-16 shadow-2xl shadow-black/40">
-          
-          <div class="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
-            <!-- Hero text -->
-            <div data-reveal>
-              <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/20 bg-indigo-500/10 px-3.5 py-1.5 text-xs font-semibold text-indigo-300">
-                <span class="h-2 w-2 rounded-full bg-cyan-400 animate-pulse"></span>
-                Inspiring Young Minds Since 1985
-              </div>
-
-              <h1 class="font-display mt-6 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.12]">
-                Where young minds <span class="gradient-text">discover their future.</span>
-              </h1>
-
-              <p class="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
-                A warm, nurturing environment empowering children to cultivate genuine curiosity, robust character, and the confidence to lead.
-              </p>
-
-              <div class="mt-8 flex flex-col sm:flex-row gap-3">
-                <a href="#contact" class="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-slate-950 shadow-lg hover:bg-slate-100 transition duration-200 hover:-translate-y-0.5">
-                  Explore Admissions <span class="ml-2">→</span>
-                </a>
-                <a href="#about" class="inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/5 px-6 py-3.5 text-sm font-bold text-white hover:bg-white/10 transition duration-200">
-                  Discover Our School
-                </a>
-              </div>
-
-              <!-- Stats counter -->
-              <div class="mt-12 grid grid-cols-3 gap-6 border-t border-white/10 pt-6">
-                <div>
-                  <strong class="block text-2xl font-bold text-white sm:text-3xl">40+</strong>
-                  <span class="text-xs text-slate-400 sm:text-sm">Years of Trust</span>
-                </div>
-                <div>
-                  <strong class="block text-2xl font-bold text-white sm:text-3xl">1K+</strong>
-                  <span class="text-xs text-slate-400 sm:text-sm">Alumni Students</span>
-                </div>
-                <div>
-                  <strong class="block text-2xl font-bold text-white sm:text-3xl">50+</strong>
-                  <span class="text-xs text-slate-400 sm:text-sm">Dedicated Mentors</span>
-                </div>
-              </div>
+    <!-- Header -->
+    <header
+      id="site-header"
+      class="fixed inset-x-0 top-0 z-50 transition-all duration-300"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <nav
+          id="main-navigation"
+          class="mt-3 sm:mt-4 flex min-h-16 items-center justify-between rounded-2xl border border-white/10 bg-brand-navy/80 px-4 sm:px-6 shadow-xl backdrop-blur-xl"
+        >
+          <!-- Logo -->
+          <a
+            href="#home"
+            class="group flex items-center gap-3"
+            aria-label="Janakalyan Primary School Home"
+          >
+            <div
+              class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-cyan-400 font-bold text-white shadow-lg shadow-indigo-500/25 transition-transform group-hover:scale-105"
+            >
+              J
             </div>
-
-            <!-- Hero image showcase -->
-            <div data-reveal class="relative">
-              <div class="relative overflow-hidden rounded-3xl border border-white/10 shadow-2xl">
-                <img 
-                  src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85" 
-                  alt="Students in a lively classroom"
-                  class="h-[380px] sm:h-[460px] w-full object-cover"
-                  loading="eager"
-                />
-                <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-transparent to-transparent"></div>
-                <div class="glass-card absolute bottom-4 left-4 right-4 rounded-2xl p-4">
-                  <p class="text-xs font-bold uppercase tracking-wider text-cyan-300">Holistic Growth</p>
-                  <p class="mt-0.5 text-sm text-slate-200">Nurturing creative thinking and collaborative leadership every day.</p>
-                </div>
-              </div>
+            <div>
+              <span class="block text-sm font-bold tracking-wide text-white"
+                >Janakalyan</span
+              >
+              <span class="block text-[11px] font-medium text-slate-400"
+                >Primary School</span
+              >
             </div>
+          </a>
 
+          <!-- Desktop Nav Links -->
+          <div class="hidden items-center gap-8 lg:flex">
+            <a
+              href="#about"
+              data-nav-link
+              class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
+              >About</a
+            >
+            <a
+              href="#academics"
+              data-nav-link
+              class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
+              >Academics</a
+            >
+            <a
+              href="#faculty"
+              data-nav-link
+              class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
+              >Faculty</a
+            >
+            <a
+              href="#life"
+              data-nav-link
+              class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
+              >School Life</a
+            >
+            <a
+              href="#contact"
+              data-nav-link
+              class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
+              >Contact</a
+            >
+          </div>
+
+          <!-- Desktop CTA -->
+          <div class="hidden sm:flex items-center gap-3">
+            <a
+              href="#contact"
+              class="rounded-xl bg-indigo-600 hover:bg-indigo-500 px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-indigo-600/30 transition duration-200 hover:-translate-y-0.5"
+            >
+              Enquire Now
+            </a>
+          </div>
+
+          <!-- Mobile Menu Toggle -->
+          <button
+            id="menu-toggle"
+            type="button"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Toggle Menu"
+            class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 hover:bg-white/10 transition lg:hidden"
+          >
+            <svg
+              id="menu-open-icon"
+              class="h-5 w-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <svg
+              id="menu-close-icon"
+              class="hidden h-5 w-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </nav>
+
+        <!-- Mobile Navigation Drawer -->
+        <div
+          id="mobile-menu"
+          aria-hidden="true"
+          class="mt-2 hidden rounded-2xl border border-white/10 bg-brand-dark/95 p-4 shadow-2xl backdrop-blur-2xl lg:hidden"
+        >
+          <div class="flex flex-col gap-2">
+            <a
+              href="#about"
+              class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white"
+              >About</a
+            >
+            <a
+              href="#academics"
+              class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white"
+              >Academics</a
+            >
+            <a
+              href="#faculty"
+              class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white"
+              >Faculty</a
+            >
+            <a
+              href="#life"
+              class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white"
+              >School Life</a
+            >
+            <a
+              href="#contact"
+              class="mobile-link rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-white/5 hover:text-white"
+              >Contact</a
+            >
+            <a
+              href="#contact"
+              class="mobile-link mt-2 rounded-xl bg-indigo-600 text-center py-2.5 text-sm font-bold text-white"
+              >Enquire Now</a
+            >
           </div>
         </div>
       </div>
-    </section>
+    </header>
 
-    <!-- ABOUT SECTION -->
-    <section id="about" data-section class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div data-reveal class="grid gap-8 lg:grid-cols-2 lg:items-center">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-widest text-indigo-400">About Janakalyan</span>
-            <h2 class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white">
-              Education that builds <span class="gradient-text">lasting foundations.</span>
-            </h2>
-          </div>
-          <p class="text-base text-slate-300 leading-relaxed sm:text-lg">
-            At Janakalyan Primary School, we combine academic rigor with empathy, creativity, and real-world values. We provide each student the individual attention and tools needed to flourish in a rapidly evolving world.
-          </p>
-        </div>
+    <!-- Main Content -->
+    <main id="main-content" class="relative">
+      <!-- HERO SECTION -->
+      <section
+        id="home"
+        class="scroll-mt-28 px-4 pt-28 pb-16 sm:px-6 sm:pt-36 sm:pb-24 lg:px-8"
+      >
+        <div class="mx-auto max-w-7xl">
+          <div
+            class="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-brand-card via-brand-dark to-brand-navy p-8 sm:p-12 lg:p-16 shadow-2xl shadow-black/40"
+          >
+            <div class="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+              <!-- Hero text -->
+              <div data-reveal>
+                <div
+                  class="inline-flex items-center gap-2 rounded-full border border-indigo-400/20 bg-indigo-500/10 px-3.5 py-1.5 text-xs font-semibold text-indigo-300"
+                >
+                  <span
+                    class="h-2 w-2 rounded-full bg-cyan-400 animate-pulse"
+                  ></span>
+                  Inspiring Young Minds Since 1985
+                </div>
 
-        <!-- Values Cards -->
-        <div data-reveal class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-indigo-400/30">
-            <div class="text-2xl text-indigo-400">✦</div>
-            <h3 class="mt-4 font-bold text-lg text-white">Curiosity</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400">Encouraging critical questions, natural wonder, and active experimentation.</p>
-          </div>
+                <h1
+                  class="font-display mt-6 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.12]"
+                >
+                  Where young minds
+                  <span class="gradient-text">discover their future.</span>
+                </h1>
 
-          <div class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-400/30">
-            <div class="text-2xl text-cyan-400">◈</div>
-            <h3 class="mt-4 font-bold text-lg text-white">Creativity</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400">Inspiring original expression through arts, collaborative projects, and innovation.</p>
-          </div>
+                <p
+                  class="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg"
+                >
+                  A warm, nurturing environment empowering children to cultivate
+                  genuine curiosity, robust character, and the confidence to
+                  lead.
+                </p>
 
-          <div class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-amber-400/30">
-            <div class="text-2xl text-amber-400">◎</div>
-            <h3 class="mt-4 font-bold text-lg text-white">Character</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400">Instilling honesty, mutual respect, civic responsibility, and kindness.</p>
-          </div>
+                <div class="mt-8 flex flex-col sm:flex-row gap-3">
+                  <a
+                    href="#contact"
+                    class="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-slate-950 shadow-lg hover:bg-slate-100 transition duration-200 hover:-translate-y-0.5"
+                  >
+                    Explore Admissions <span class="ml-2">→</span>
+                  </a>
+                  <a
+                    href="#about"
+                    class="inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/5 px-6 py-3.5 text-sm font-bold text-white hover:bg-white/10 transition duration-200"
+                  >
+                    Discover Our School
+                  </a>
+                </div>
 
-          <div class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/30">
-            <div class="text-2xl text-emerald-400">↗</div>
-            <h3 class="mt-4 font-bold text-lg text-white">Confidence</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400">Guiding children to discover their unique strengths and speak with conviction.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+                <!-- Stats counter -->
+                <div
+                  class="mt-12 grid grid-cols-3 gap-6 border-t border-white/10 pt-6"
+                >
+                  <div>
+                    <strong
+                      class="block text-2xl font-bold text-white sm:text-3xl"
+                      >40+</strong
+                    >
+                    <span class="text-xs text-slate-400 sm:text-sm"
+                      >Years of Trust</span
+                    >
+                  </div>
+                  <div>
+                    <strong
+                      class="block text-2xl font-bold text-white sm:text-3xl"
+                      >1K+</strong
+                    >
+                    <span class="text-xs text-slate-400 sm:text-sm"
+                      >Alumni Students</span
+                    >
+                  </div>
+                  <div>
+                    <strong
+                      class="block text-2xl font-bold text-white sm:text-3xl"
+                      >50+</strong
+                    >
+                    <span class="text-xs text-slate-400 sm:text-sm"
+                      >Dedicated Mentors</span
+                    >
+                  </div>
+                </div>
+              </div>
 
-    <!-- ACADEMICS SECTION -->
-    <section id="academics" data-section class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div data-reveal class="max-w-2xl">
-          <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Academics</span>
-          <h2 class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white">
-            Designed for genuine <span class="gradient-text">understanding.</span>
-          </h2>
-          <p class="mt-3 text-base text-slate-300">A child-centered curriculum connecting conceptual clarity with active learning.</p>
-        </div>
-
-        <div data-reveal class="mt-10 grid gap-6 md:grid-cols-3">
-          <!-- Card 1 -->
-          <article class="overflow-hidden rounded-2xl border border-white/10 bg-brand-card/60 transition duration-300 hover:-translate-y-1.5 hover:shadow-glow">
-            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="Core Learning" class="h-48 w-full object-cover" loading="lazy">
-            <div class="p-6">
-              <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Foundational</span>
-              <h3 class="mt-2 text-xl font-bold text-white">Core Literacy & STEM</h3>
-              <p class="mt-2 text-sm text-slate-300 leading-relaxed">Strengthening fundamental mathematics, language arts, and basic sciences through guided discovery.</p>
+              <!-- Hero image showcase -->
+              <div data-reveal class="relative">
+                <div
+                  class="relative overflow-hidden rounded-3xl border border-white/10 shadow-2xl"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85"
+                    alt="Students in a lively classroom"
+                    class="h-[380px] sm:h-[460px] w-full object-cover"
+                    loading="eager"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-brand-navy via-transparent to-transparent"
+                  ></div>
+                  <div
+                    class="glass-card absolute bottom-4 left-4 right-4 rounded-2xl p-4"
+                  >
+                    <p
+                      class="text-xs font-bold uppercase tracking-wider text-cyan-300"
+                    >
+                      Holistic Growth
+                    </p>
+                    <p class="mt-0.5 text-sm text-slate-200">
+                      Nurturing creative thinking and collaborative leadership
+                      every day.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="overflow-hidden rounded-2xl border border-white/10 bg-brand-card/60 transition duration-300 hover:-translate-y-1.5 hover:shadow-glow-teal">
-            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80" alt="Experiential Learning" class="h-48 w-full object-cover" loading="lazy">
-            <div class="p-6">
-              <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Experiential</span>
-              <h3 class="mt-2 text-xl font-bold text-white">Hands-on Labs</h3>
-              <p class="mt-2 text-sm text-slate-300 leading-relaxed">Encouraging practical experiments, outdoor studies, and group projects that make learning tangible.</p>
-            </div>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="overflow-hidden rounded-2xl border border-white/10 bg-brand-card/60 transition duration-300 hover:-translate-y-1.5 hover:shadow-glow">
-            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=80" alt="Future Skills" class="h-48 w-full object-cover" loading="lazy">
-            <div class="p-6">
-              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Future Ready</span>
-              <h3 class="mt-2 text-xl font-bold text-white">Digital & Life Skills</h3>
-              <p class="mt-2 text-sm text-slate-300 leading-relaxed">Developing early communication mastery, team problem solving, and safe digital awareness.</p>
-            </div>
-          </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- FACULTY SECTION -->
-    <section id="faculty" data-section class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div data-reveal class="grid gap-10 lg:grid-cols-2 lg:items-center">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-widest text-indigo-400">Our Faculty</span>
-            <h2 class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white">
-              Educators who genuinely <span class="gradient-text">care.</span>
-            </h2>
-            <p class="mt-4 text-base text-slate-300 leading-relaxed">
-              Our educators do not just lecture — they mentor, listen, and build personalized pathways for every student's learning pace.
+      <!-- ABOUT SECTION -->
+      <section
+        id="about"
+        data-section
+        class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto max-w-7xl">
+          <div data-reveal class="grid gap-8 lg:grid-cols-2 lg:items-center">
+            <div>
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-indigo-400"
+                >About Janakalyan</span
+              >
+              <h2
+                class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white"
+              >
+                Education that builds
+                <span class="gradient-text">lasting foundations.</span>
+              </h2>
+            </div>
+            <p class="text-base text-slate-300 leading-relaxed sm:text-lg">
+              At Janakalyan Primary School, we combine academic rigor with
+              empathy, creativity, and real-world values. We provide each
+              student the individual attention and tools needed to flourish in a
+              rapidly evolving world.
             </p>
           </div>
 
-          <div class="grid gap-4 sm:grid-cols-2">
-            <div class="glass-card rounded-2xl p-6">
-              <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-300 font-bold">✦</div>
-              <h3 class="mt-4 font-bold text-white">Experienced Mentors</h3>
-              <p class="mt-2 text-sm text-slate-400">Certified primary educators passionate about early childhood cognitive growth.</p>
+          <!-- Values Cards -->
+          <div
+            data-reveal
+            class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            <div
+              class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-indigo-400/30"
+            >
+              <div class="text-2xl text-indigo-400">✦</div>
+              <h3 class="mt-4 font-bold text-lg text-white">Curiosity</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Encouraging critical questions, natural wonder, and active
+                experimentation.
+              </p>
             </div>
-            <div class="glass-card rounded-2xl p-6">
-              <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/20 text-cyan-300 font-bold">◇</div>
-              <h3 class="mt-4 font-bold text-white">Supportive Ratio</h3>
-              <p class="mt-2 text-sm text-slate-400">Low student-to-teacher ratios to guarantee individualized attention and guidance.</p>
+
+            <div
+              class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-400/30"
+            >
+              <div class="text-2xl text-cyan-400">◈</div>
+              <h3 class="mt-4 font-bold text-lg text-white">Creativity</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Inspiring original expression through arts, collaborative
+                projects, and innovation.
+              </p>
+            </div>
+
+            <div
+              class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-amber-400/30"
+            >
+              <div class="text-2xl text-amber-400">◎</div>
+              <h3 class="mt-4 font-bold text-lg text-white">Character</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Instilling honesty, mutual respect, civic responsibility, and
+                kindness.
+              </p>
+            </div>
+
+            <div
+              class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/30"
+            >
+              <div class="text-2xl text-emerald-400">↗</div>
+              <h3 class="mt-4 font-bold text-lg text-white">Confidence</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Guiding children to discover their unique strengths and speak
+                with conviction.
+              </p>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- SCHOOL LIFE SECTION -->
-    <section id="life" data-section class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div data-reveal>
-          <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Campus Experience</span>
-          <h2 class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white">
-            Life beyond the <span class="gradient-text">blackboard.</span>
-          </h2>
-        </div>
-
-        <div data-reveal class="mt-10 grid gap-6 lg:grid-cols-3">
-          <div class="relative overflow-hidden rounded-3xl border border-white/10 lg:col-span-2 min-h-[350px]">
-            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=85" alt="School Activities" class="absolute inset-0 h-full w-full object-cover" loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent"></div>
-            <div class="absolute bottom-6 left-6 right-6">
-              <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">Co-Curricular</span>
-              <h3 class="mt-1 text-2xl font-bold text-white">Sports, Performing Arts & Clubs</h3>
-              <p class="mt-2 max-w-lg text-sm text-slate-200">Enabling children to explore their athletic, theatrical, and musical passions in a supportive environment.</p>
-            </div>
+      <!-- ACADEMICS SECTION -->
+      <section
+        id="academics"
+        data-section
+        class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto max-w-7xl">
+          <div data-reveal class="max-w-2xl">
+            <span
+              class="text-xs font-bold uppercase tracking-widest text-cyan-400"
+              >Academics</span
+            >
+            <h2
+              class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white"
+            >
+              Designed for genuine
+              <span class="gradient-text">understanding.</span>
+            </h2>
+            <p class="mt-3 text-base text-slate-300">
+              A child-centered curriculum connecting conceptual clarity with
+              active learning.
+            </p>
           </div>
 
-          <div class="relative overflow-hidden rounded-3xl border border-white/10 min-h-[350px]">
-            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85" alt="Nature Exploration" class="absolute inset-0 h-full w-full object-cover" loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent"></div>
-            <div class="absolute bottom-6 left-6 right-6">
-              <span class="text-xs font-bold uppercase tracking-wider text-indigo-300">Field Trips</span>
-              <h3 class="mt-1 text-xl font-bold text-white">Interactive Expeditions</h3>
-              <p class="mt-2 text-sm text-slate-200">Field visits and outdoor exploration that bring textbook concepts alive.</p>
-            </div>
+          <div data-reveal class="mt-10 grid gap-6 md:grid-cols-3">
+            <!-- Card 1 -->
+            <article
+              class="overflow-hidden rounded-2xl border border-white/10 bg-brand-card/60 transition duration-300 hover:-translate-y-1.5 hover:shadow-glow"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+                alt="Core Learning"
+                class="h-48 w-full object-cover"
+                loading="lazy"
+              />
+              <div class="p-6">
+                <span
+                  class="text-xs font-bold uppercase tracking-wider text-indigo-400"
+                  >Foundational</span
+                >
+                <h3 class="mt-2 text-xl font-bold text-white">
+                  Core Literacy & STEM
+                </h3>
+                <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                  Strengthening fundamental mathematics, language arts, and
+                  basic sciences through guided discovery.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+              class="overflow-hidden rounded-2xl border border-white/10 bg-brand-card/60 transition duration-300 hover:-translate-y-1.5 hover:shadow-glow-teal"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80"
+                alt="Experiential Learning"
+                class="h-48 w-full object-cover"
+                loading="lazy"
+              />
+              <div class="p-6">
+                <span
+                  class="text-xs font-bold uppercase tracking-wider text-cyan-400"
+                  >Experiential</span
+                >
+                <h3 class="mt-2 text-xl font-bold text-white">Hands-on Labs</h3>
+                <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                  Encouraging practical experiments, outdoor studies, and group
+                  projects that make learning tangible.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article
+              class="overflow-hidden rounded-2xl border border-white/10 bg-brand-card/60 transition duration-300 hover:-translate-y-1.5 hover:shadow-glow"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=80"
+                alt="Future Skills"
+                class="h-48 w-full object-cover"
+                loading="lazy"
+              />
+              <div class="p-6">
+                <span
+                  class="text-xs font-bold uppercase tracking-wider text-emerald-400"
+                  >Future Ready</span
+                >
+                <h3 class="mt-2 text-xl font-bold text-white">
+                  Digital & Life Skills
+                </h3>
+                <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                  Developing early communication mastery, team problem solving,
+                  and safe digital awareness.
+                </p>
+              </div>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- CONTACT SECTION WITH FUNCTIONAL FORM SUBMISSION -->
-    <section id="contact" data-section class="scroll-mt-28 px-4 py-20 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div data-reveal class="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-brand-card via-brand-dark to-brand-navy p-8 sm:p-12 lg:p-16 shadow-2xl">
-          
-          <div class="grid gap-12 lg:grid-cols-2">
-            <!-- Contact info -->
+      <!-- FACULTY SECTION -->
+      <section
+        id="faculty"
+        data-section
+        class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto max-w-7xl">
+          <div data-reveal class="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
-              <span class="text-xs font-bold uppercase tracking-widest text-indigo-400">Get In Touch</span>
-              <h2 class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white">
-                Let's start your child's journey.
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-indigo-400"
+                >Our Faculty</span
+              >
+              <h2
+                class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white"
+              >
+                Educators who genuinely <span class="gradient-text">care.</span>
               </h2>
               <p class="mt-4 text-base text-slate-300 leading-relaxed">
-                Have questions regarding admissions, curriculum, or visiting our campus? Reach out directly and our administrative team will assist you promptly.
+                Our educators do not just lecture — they mentor, listen, and
+                build personalized pathways for every student's learning pace.
               </p>
+            </div>
 
-              <div class="mt-8 space-y-5">
-                <div class="flex items-center gap-4">
-                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-indigo-400">
-                    ✉
-                  </div>
-                  <div>
-                    <p class="text-xs text-slate-400">Admissions Email</p>
-                    <a href="mailto:sparshdhital.official@gmail.com" class="text-sm font-semibold text-white hover:text-indigo-300 transition">
-                      sparshdhital.official@gmail.com
-                    </a>
-                  </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="glass-card rounded-2xl p-6">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-300 font-bold"
+                >
+                  ✦
                 </div>
+                <h3 class="mt-4 font-bold text-white">Experienced Mentors</h3>
+                <p class="mt-2 text-sm text-slate-400">
+                  Certified primary educators passionate about early childhood
+                  cognitive growth.
+                </p>
+              </div>
+              <div class="glass-card rounded-2xl p-6">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/20 text-cyan-300 font-bold"
+                >
+                  ◇
+                </div>
+                <h3 class="mt-4 font-bold text-white">Supportive Ratio</h3>
+                <p class="mt-2 text-sm text-slate-400">
+                  Low student-to-teacher ratios to guarantee individualized
+                  attention and guidance.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-                <div class="flex items-center gap-4">
-                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-cyan-400">
-                    ☎
-                  </div>
-                  <div>
-                    <p class="text-xs text-slate-400">School Hotline</p>
-                    <a href="tel:+97701000000" class="text-sm font-semibold text-white hover:text-cyan-300 transition">
-                      +977 (01) 000-0000
-                    </a>
-                  </div>
-                </div>
+      <!-- SCHOOL LIFE SECTION -->
+      <section
+        id="life"
+        data-section
+        class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto max-w-7xl">
+          <div data-reveal>
+            <span
+              class="text-xs font-bold uppercase tracking-widest text-cyan-400"
+              >Campus Experience</span
+            >
+            <h2
+              class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white"
+            >
+              Life beyond the <span class="gradient-text">blackboard.</span>
+            </h2>
+          </div>
 
-                <div class="flex items-center gap-4">
-                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-emerald-400">
-                    ⌖
-                  </div>
-                  <div>
-                    <p class="text-xs text-slate-400">Campus Location</p>
-                    <p class="text-sm font-semibold text-white">Janakalyan Primary School Campus</p>
-                  </div>
-                </div>
+          <div data-reveal class="mt-10 grid gap-6 lg:grid-cols-3">
+            <div
+              class="relative overflow-hidden rounded-3xl border border-white/10 lg:col-span-2 min-h-[350px]"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=85"
+                alt="School Activities"
+                class="absolute inset-0 h-full w-full object-cover"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent"
+              ></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <span
+                  class="text-xs font-bold uppercase tracking-wider text-cyan-300"
+                  >Co-Curricular</span
+                >
+                <h3 class="mt-1 text-2xl font-bold text-white">
+                  Sports, Performing Arts & Clubs
+                </h3>
+                <p class="mt-2 max-w-lg text-sm text-slate-200">
+                  Enabling children to explore their athletic, theatrical, and
+                  musical passions in a supportive environment.
+                </p>
               </div>
             </div>
 
-            <!-- Contact Form -->
-            <form id="contact-form" class="space-y-4" novalidate>
-              <!-- Anti-Spam Honeypot -->
-              <input type="text" name="_honey" style="display:none">
-              
-              <!-- Form Subject for email inbox -->
-              <input type="hidden" name="_subject" value="New Admission Enquiry - Janakalyan Primary School">
-
-              <div>
-                <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
-                  Full Name <span class="text-rose-400">*</span>
-                </label>
-                <input 
-                  type="text" 
-                  id="name" 
-                  name="name" 
-                  required 
-                  placeholder="Parent or Guardian's Name"
-                  class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-indigo-400 focus:bg-white/10 focus:outline-none"
+            <div
+              class="relative overflow-hidden rounded-3xl border border-white/10 min-h-[350px]"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85"
+                alt="Nature Exploration"
+                class="absolute inset-0 h-full w-full object-cover"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent"
+              ></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <span
+                  class="text-xs font-bold uppercase tracking-wider text-indigo-300"
+                  >Field Trips</span
                 >
-                <p id="name-error" class="mt-1 hidden text-xs text-rose-400"></p>
+                <h3 class="mt-1 text-xl font-bold text-white">
+                  Interactive Expeditions
+                </h3>
+                <p class="mt-2 text-sm text-slate-200">
+                  Field visits and outdoor exploration that bring textbook
+                  concepts alive.
+                </p>
               </div>
-
-              <div>
-                <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
-                  Email Address <span class="text-rose-400">*</span>
-                </label>
-                <input 
-                  type="email" 
-                  id="email" 
-                  name="email" 
-                  required 
-                  placeholder="e.g. parent@example.com"
-                  class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-indigo-400 focus:bg-white/10 focus:outline-none"
-                >
-                <p id="email-error" class="mt-1 hidden text-xs text-rose-400"></p>
-              </div>
-
-              <div>
-                <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
-                  Your Message or Enquiry <span class="text-rose-400">*</span>
-                </label>
-                <textarea 
-                  id="message" 
-                  name="message" 
-                  rows="4" 
-                  required 
-                  placeholder="Please specify child's grade or query..."
-                  class="w-full resize-none rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-indigo-400 focus:bg-white/10 focus:outline-none"
-                ></textarea>
-                <p id="message-error" class="mt-1 hidden text-xs text-rose-400"></p>
-              </div>
-
-              <button 
-                type="submit" 
-                id="contact-submit" 
-                class="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-indigo-600/30 transition duration-200 hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed"
-              >
-                <span id="contact-submit-text">Send Enquiry</span>
-                <svg id="contact-submit-spinner" class="hidden h-4 w-4 animate-spin text-white" fill="none" viewBox="0 0 24 24">
-                  <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                  <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
-                </svg>
-              </button>
-
-              <!-- Status Alert Banner -->
-              <div id="form-status" class="hidden rounded-xl border p-3.5 text-center text-sm font-medium" role="status" aria-live="polite"></div>
-            </form>
-
+            </div>
           </div>
         </div>
+      </section>
+
+      <!-- CONTACT SECTION WITH FUNCTIONAL FORM SUBMISSION -->
+      <section
+        id="contact"
+        data-section
+        class="scroll-mt-28 px-4 py-20 sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto max-w-7xl">
+          <div
+            data-reveal
+            class="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-brand-card via-brand-dark to-brand-navy p-8 sm:p-12 lg:p-16 shadow-2xl"
+          >
+            <div class="grid gap-12 lg:grid-cols-2">
+              <!-- Contact info -->
+              <div>
+                <span
+                  class="text-xs font-bold uppercase tracking-widest text-indigo-400"
+                  >Get In Touch</span
+                >
+                <h2
+                  class="font-display mt-3 text-3xl font-bold sm:text-4xl text-white"
+                >
+                  Let's start your child's journey.
+                </h2>
+                <p class="mt-4 text-base text-slate-300 leading-relaxed">
+                  Have questions regarding admissions, curriculum, or visiting
+                  our campus? Reach out directly and our administrative team
+                  will assist you promptly.
+                </p>
+
+                <div class="mt-8 space-y-5">
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-indigo-400"
+                    >
+                      ✉
+                    </div>
+                    <div>
+                      <p class="text-xs text-slate-400">Admissions Email</p>
+                      <a
+                        href="mailto:sparshdhital.official@gmail.com"
+                        class="text-sm font-semibold text-white hover:text-indigo-300 transition"
+                      >
+                        sparshdhital.official@gmail.com
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-cyan-400"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <p class="text-xs text-slate-400">School Hotline</p>
+                      <a
+                        href="tel:+97701000000"
+                        class="text-sm font-semibold text-white hover:text-cyan-300 transition"
+                      >
+                        +977 (01) 000-0000
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-emerald-400"
+                    >
+                      ⌖
+                    </div>
+                    <div>
+                      <p class="text-xs text-slate-400">Campus Location</p>
+                      <p class="text-sm font-semibold text-white">
+                        Janakalyan Primary School Campus
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Contact Form -->
+              <form id="contact-form" class="space-y-4" novalidate>
+                <!-- Anti-Spam Honeypot -->
+                <input type="text" name="_honey" style="display: none" />
+
+                <!-- Form Subject for email inbox -->
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="New Admission Enquiry - Janakalyan Primary School"
+                />
+
+                <div>
+                  <label
+                    for="name"
+                    class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5"
+                  >
+                    Full Name <span class="text-rose-400">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    placeholder="Parent or Guardian's Name"
+                    class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-indigo-400 focus:bg-white/10 focus:outline-none"
+                  />
+                  <p
+                    id="name-error"
+                    class="mt-1 hidden text-xs text-rose-400"
+                  ></p>
+                </div>
+
+                <div>
+                  <label
+                    for="email"
+                    class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5"
+                  >
+                    Email Address <span class="text-rose-400">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="e.g. parent@example.com"
+                    class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-indigo-400 focus:bg-white/10 focus:outline-none"
+                  />
+                  <p
+                    id="email-error"
+                    class="mt-1 hidden text-xs text-rose-400"
+                  ></p>
+                </div>
+
+                <div>
+                  <label
+                    for="message"
+                    class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5"
+                  >
+                    Your Message or Enquiry <span class="text-rose-400">*</span>
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Please specify child's grade or query..."
+                    class="w-full resize-none rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-indigo-400 focus:bg-white/10 focus:outline-none"
+                  ></textarea>
+                  <p
+                    id="message-error"
+                    class="mt-1 hidden text-xs text-rose-400"
+                  ></p>
+                </div>
+
+                <button
+                  type="submit"
+                  id="contact-submit"
+                  class="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-indigo-600/30 transition duration-200 hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed"
+                >
+                  <span id="contact-submit-text">Send Enquiry</span>
+                  <svg
+                    id="contact-submit-spinner"
+                    class="hidden h-4 w-4 animate-spin text-white"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <circle
+                      class="opacity-25"
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="4"
+                    ></circle>
+                    <path
+                      class="opacity-75"
+                      fill="currentColor"
+                      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+                    ></path>
+                  </svg>
+                </button>
+
+                <!-- Status Alert Banner -->
+                <div
+                  id="form-status"
+                  class="hidden rounded-xl border p-3.5 text-center text-sm font-medium"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="border-t border-white/10 bg-brand-navy px-4 py-10 sm:px-6 lg:px-8"
+    >
+      <div
+        class="mx-auto max-w-7xl flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-400"
+      >
+        <div>
+          <p class="font-bold text-white text-sm">Janakalyan Primary School</p>
+          <p class="mt-1">Empowering the next generation of thinkers.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#about" class="hover:text-white transition">About</a>
+          <a href="#academics" class="hover:text-white transition">Academics</a>
+          <a href="#faculty" class="hover:text-white transition">Faculty</a>
+          <a href="#life" class="hover:text-white transition">Campus Life</a>
+          <a href="#contact" class="hover:text-white transition">Contact</a>
+          <a href="404.html" class="hover:text-white transition"
+            >404 Error Page</a
+          >
+        </div>
+
+        <p>
+          © <span id="current-year">2026</span> Janakalyan. All rights reserved.
+        </p>
       </div>
-    </section>
+    </footer>
 
-  </main>
+    <!-- Back to top button -->
+    <button
+      id="back-to-top"
+      type="button"
+      aria-label="Back to Top"
+      class="pointer-events-none fixed bottom-6 left-6 z-40 flex h-10 w-10 translate-y-4 items-center justify-center rounded-xl border border-white/10 bg-brand-card text-white opacity-0 shadow-xl transition-all duration-300 hover:bg-indigo-600"
+    >
+      <svg
+        class="h-4 w-4"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2.5"
+          d="M5 15l7-7 7 7"
+        />
+      </svg>
+    </button>
 
-  <!-- Footer -->
-  <footer class="border-t border-white/10 bg-brand-navy px-4 py-10 sm:px-6 lg:px-8">
-    <div class="mx-auto max-w-7xl flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-400">
-      <div>
-        <p class="font-bold text-white text-sm">Janakalyan Primary School</p>
-        <p class="mt-1">Empowering the next generation of thinkers.</p>
+    <!-- Interactive Chatbot Assistant -->
+    <button
+      id="chatbot-toggle"
+      type="button"
+      aria-label="Open Assistant"
+      class="fixed bottom-6 right-6 z-40 flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-xl shadow-indigo-600/30 hover:scale-105 transition duration-200"
+    >
+      💬
+    </button>
+
+    <div
+      id="chatbot"
+      class="fixed bottom-20 right-6 z-50 hidden w-[calc(100%-3rem)] max-w-xs overflow-hidden rounded-2xl border border-white/10 bg-brand-dark/95 shadow-2xl backdrop-blur-2xl"
+    >
+      <div
+        class="flex items-center justify-between border-b border-white/10 px-4 py-3 bg-brand-card/50"
+      >
+        <div class="flex items-center gap-2">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          <p class="text-xs font-bold text-white">School Assistant</p>
+        </div>
+        <button
+          id="chatbot-close"
+          class="text-slate-400 hover:text-white text-lg"
+        >
+          ×
+        </button>
       </div>
 
-      <div class="flex flex-wrap gap-4">
-        <a href="#about" class="hover:text-white transition">About</a>
-        <a href="#academics" class="hover:text-white transition">Academics</a>
-        <a href="#faculty" class="hover:text-white transition">Faculty</a>
-        <a href="#life" class="hover:text-white transition">Campus Life</a>
-        <a href="#contact" class="hover:text-white transition">Contact</a>
-        <a href="404.html" class="hover:text-white transition">404 Error Page</a>
+      <div
+        id="chatbot-messages"
+        class="h-56 space-y-2 overflow-y-auto p-4 text-xs leading-relaxed"
+      >
+        <div class="rounded-xl bg-white/5 p-2.5 text-slate-200">
+          Hello! Welcome to Janakalyan Primary School. How can I help you today?
+        </div>
       </div>
 
-      <p>© <span id="current-year">2026</span> Janakalyan. All rights reserved.</p>
+      <form
+        id="chatbot-form"
+        class="flex gap-1.5 border-t border-white/10 p-2.5 bg-brand-card/30"
+      >
+        <input
+          id="chatbot-input"
+          type="text"
+          placeholder="Ask about fees, admissions..."
+          class="min-w-0 flex-1 rounded-lg border border-white/10 bg-white/5 px-2.5 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-400"
+        />
+        <button
+          type="submit"
+          class="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-indigo-500"
+        >
+          Send
+        </button>
+      </form>
     </div>
-  </footer>
 
-  <!-- Back to top button -->
-  <button id="back-to-top" type="button" aria-label="Back to Top" class="pointer-events-none fixed bottom-6 left-6 z-40 flex h-10 w-10 translate-y-4 items-center justify-center rounded-xl border border-white/10 bg-brand-card text-white opacity-0 shadow-xl transition-all duration-300 hover:bg-indigo-600">
-    <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
-  </button>
-
-  <!-- Interactive Chatbot Assistant -->
-  <button id="chatbot-toggle" type="button" aria-label="Open Assistant" class="fixed bottom-6 right-6 z-40 flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-xl shadow-indigo-600/30 hover:scale-105 transition duration-200">
-    💬
-  </button>
-
-  <div id="chatbot" class="fixed bottom-20 right-6 z-50 hidden w-[calc(100%-3rem)] max-w-xs overflow-hidden rounded-2xl border border-white/10 bg-brand-dark/95 shadow-2xl backdrop-blur-2xl">
-    <div class="flex items-center justify-between border-b border-white/10 px-4 py-3 bg-brand-card/50">
-      <div class="flex items-center gap-2">
-        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
-        <p class="text-xs font-bold text-white">School Assistant</p>
-      </div>
-      <button id="chatbot-close" class="text-slate-400 hover:text-white text-lg">×</button>
-    </div>
-
-    <div id="chatbot-messages" class="h-56 space-y-2 overflow-y-auto p-4 text-xs leading-relaxed">
-      <div class="rounded-xl bg-white/5 p-2.5 text-slate-200">
-        Hello! Welcome to Janakalyan Primary School. How can I help you today?
-      </div>
-    </div>
-
-    <form id="chatbot-form" class="flex gap-1.5 border-t border-white/10 p-2.5 bg-brand-card/30">
-      <input id="chatbot-input" type="text" placeholder="Ask about fees, admissions..." class="min-w-0 flex-1 rounded-lg border border-white/10 bg-white/5 px-2.5 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-400">
-      <button type="submit" class="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-indigo-500">Send</button>
-    </form>
-  </div>
-
-  <!-- JavaScript -->
-  <script src="script.js" defer></script>
-</body>
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+  </body>
 </html>
